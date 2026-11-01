@@ -1,141 +1,141 @@
 ﻿classroom_id,classroom,date,pm25_ugm3,pm10_ugm3,co2_ppm,temp_c,rh_pct,hcei,rating
-c01,Classroom 01,10 Jul,15,40,487,29.2,82,87,Healthy
-c01,Classroom 01,11 Jul,16,35,464,30.5,80,87,Healthy
-c01,Classroom 01,12 Jul,13,35,513,31.3,75,88,Healthy
-c01,Classroom 01,13 Jul,15,40,472,31,83,86,Healthy
-c01,Classroom 01,14 Jul,15,39,509,30.8,80,87,Healthy
-c01,Classroom 01,15 Jul,12,30,498,31.4,83,87,Healthy
-c01,Classroom 01,16 Jul,17,34,479,30,82,86,Healthy
-c01,Classroom 01,17 Jul,17,36,482,31.5,79,86,Healthy
-c01,Classroom 01,18 Jul,17,39,497,29.2,75,88,Healthy
-c01,Classroom 01,19 Jul,15,30,517,30.7,78,88,Healthy
-c01,Classroom 01,20 Jul,13,28,485,30,79,89,Healthy
-c01,Classroom 01,21 Jul,17,37,468,30.2,82,86,Healthy
-c01,Classroom 01,22 Jul,13,30,467,30.9,76,89,Healthy
-c01,Classroom 01,23 Jul,13,30,507,31.4,76,89,Healthy
-c02,Classroom 02,10 Jul,15,30,494,31.8,75,88,Healthy
-c02,Classroom 02,11 Jul,16,37,491,29.7,81,87,Healthy
-c02,Classroom 02,12 Jul,15,35,471,31.3,74,88,Healthy
-c02,Classroom 02,13 Jul,17,42,464,30.8,75,87,Healthy
-c02,Classroom 02,14 Jul,17,32,512,31.5,78,86,Healthy
-c02,Classroom 02,15 Jul,14,39,455,31.3,80,87,Healthy
-c02,Classroom 02,16 Jul,16,38,461,32.2,78,86,Healthy
-c02,Classroom 02,17 Jul,15,38,520,31.4,81,86,Healthy
-c02,Classroom 02,18 Jul,14,42,515,30.4,77,88,Healthy
-c02,Classroom 02,19 Jul,14,41,512,29.9,80,87,Healthy
-c02,Classroom 02,20 Jul,14,34,491,30.3,76,89,Healthy
-c02,Classroom 02,21 Jul,15,32,488,31.6,76,88,Healthy
-c02,Classroom 02,22 Jul,18,33,492,31.2,76,87,Healthy
-c02,Classroom 02,23 Jul,16,39,488,31.6,76,87,Healthy
-c03,Classroom 03,10 Jul,13,26,498,29.5,85,87,Healthy
-c03,Classroom 03,11 Jul,12,31,447,29.8,80,90,Healthy
-c03,Classroom 03,12 Jul,14,28,495,29.3,81,88,Healthy
-c03,Classroom 03,13 Jul,15,36,454,28.5,84,87,Healthy
-c03,Classroom 03,14 Jul,16,30,446,30.3,84,87,Healthy
-c03,Classroom 03,15 Jul,12,29,478,29.3,85,88,Healthy
-c03,Classroom 03,16 Jul,12,35,443,29.4,81,89,Healthy
-c03,Classroom 03,17 Jul,16,33,487,29.3,80,88,Healthy
-c03,Classroom 03,18 Jul,14,25,464,29.6,78,90,Healthy
-c03,Classroom 03,19 Jul,16,32,504,30.1,80,87,Healthy
-c03,Classroom 03,20 Jul,12,34,495,28.6,79,89,Healthy
-c03,Classroom 03,21 Jul,15,32,505,31.1,86,85,Healthy
-c03,Classroom 03,22 Jul,14,30,447,29.4,83,88,Healthy
-c03,Classroom 03,23 Jul,12,29,467,29.8,83,89,Healthy
-c04,Classroom 04,10 Jul,11,25,435,27.9,82,90,Healthy
-c04,Classroom 04,11 Jul,15,29,466,30.7,85,86,Healthy
-c04,Classroom 04,12 Jul,13,25,450,28,84,88,Healthy
-c04,Classroom 04,13 Jul,15,33,440,30,80,88,Healthy
-c04,Classroom 04,14 Jul,11,30,445,29.8,86,88,Healthy
-c04,Classroom 04,15 Jul,12,32,431,27.9,86,88,Healthy
-c04,Classroom 04,16 Jul,14,24,485,30.3,81,89,Healthy
-c04,Classroom 04,17 Jul,13,31,452,28,86,87,Healthy
-c04,Classroom 04,18 Jul,15,24,475,29.5,84,87,Healthy
-c04,Classroom 04,19 Jul,13,26,430,28.1,87,88,Healthy
-c04,Classroom 04,20 Jul,11,25,431,30.6,88,88,Healthy
-c04,Classroom 04,21 Jul,15,34,452,28.3,84,87,Healthy
-c04,Classroom 04,22 Jul,12,29,465,28.3,87,87,Healthy
-c04,Classroom 04,23 Jul,13,33,444,28.8,88,86,Healthy
-c05,Classroom 05,10 Jul,10,24,459,29.4,88,88,Healthy
-c05,Classroom 05,11 Jul,12,27,444,28.6,88,87,Healthy
-c05,Classroom 05,12 Jul,13,31,494,29.8,86,87,Healthy
-c05,Classroom 05,13 Jul,14,31,450,28.5,84,87,Healthy
-c05,Classroom 05,14 Jul,11,30,467,29.3,87,88,Healthy
-c05,Classroom 05,15 Jul,11,26,473,29.7,86,88,Healthy
-c05,Classroom 05,16 Jul,11,24,487,28.2,89,87,Healthy
-c05,Classroom 05,17 Jul,10,28,441,29.7,82,90,Healthy
-c05,Classroom 05,18 Jul,11,23,447,29.4,81,90,Healthy
-c05,Classroom 05,19 Jul,11,31,443,29.1,83,89,Healthy
-c05,Classroom 05,20 Jul,10,27,455,29.7,88,88,Healthy
-c05,Classroom 05,21 Jul,11,25,489,28.5,81,90,Healthy
-c05,Classroom 05,22 Jul,10,29,442,27.3,82,90,Healthy
-c05,Classroom 05,23 Jul,10,26,444,27.8,82,90,Healthy
-c06,Classroom 06,10 Jul,17,30,507,30.6,76,88,Healthy
-c06,Classroom 06,11 Jul,13,32,510,32.2,75,88,Healthy
-c06,Classroom 06,12 Jul,16,36,496,31.3,80,86,Healthy
-c06,Classroom 06,13 Jul,13,38,482,29.8,81,88,Healthy
-c06,Classroom 06,14 Jul,15,28,512,31.6,80,87,Healthy
-c06,Classroom 06,15 Jul,14,38,471,31.1,79,88,Healthy
-c06,Classroom 06,16 Jul,16,32,512,31.9,80,86,Healthy
-c06,Classroom 06,17 Jul,16,35,518,31.1,78,87,Healthy
-c06,Classroom 06,18 Jul,15,28,506,32.1,78,87,Healthy
-c06,Classroom 06,19 Jul,18,34,479,29.9,80,87,Healthy
-c06,Classroom 06,20 Jul,12,37,502,31.5,79,88,Healthy
-c06,Classroom 06,21 Jul,16,36,483,31.5,79,87,Healthy
-c06,Classroom 06,22 Jul,17,37,506,32,77,86,Healthy
-c06,Classroom 06,23 Jul,15,38,465,29.5,77,88,Healthy
-c07,Classroom 07,10 Jul,12,23,414,27,90,87,Healthy
-c07,Classroom 07,11 Jul,13,24,433,28.2,87,88,Healthy
-c07,Classroom 07,12 Jul,13,26,422,28.1,91,86,Healthy
-c07,Classroom 07,13 Jul,10,28,439,29.4,84,89,Healthy
-c07,Classroom 07,14 Jul,12,23,415,29.2,90,87,Healthy
-c07,Classroom 07,15 Jul,11,25,459,27.9,87,88,Healthy
-c07,Classroom 07,16 Jul,10,26,457,27.9,88,88,Healthy
-c07,Classroom 07,17 Jul,10,26,452,27.8,91,87,Healthy
-c07,Classroom 07,18 Jul,13,22,423,27.1,91,86,Healthy
-c07,Classroom 07,19 Jul,12,23,440,28.9,85,89,Healthy
-c07,Classroom 07,20 Jul,9,22,470,28.6,86,89,Healthy
-c07,Classroom 07,21 Jul,13,21,466,29.8,84,89,Healthy
-c07,Classroom 07,22 Jul,11,29,428,29.1,88,88,Healthy
-c07,Classroom 07,23 Jul,13,25,414,29.5,89,87,Healthy
-c08,Classroom 08,10 Jul,15,30,465,30.7,80,88,Healthy
-c08,Classroom 08,11 Jul,14,31,504,31.3,84,86,Healthy
-c08,Classroom 08,12 Jul,12,31,493,29.1,77,90,Healthy
-c08,Classroom 08,13 Jul,13,36,477,30.1,81,88,Healthy
-c08,Classroom 08,14 Jul,16,32,463,30.9,84,86,Healthy
-c08,Classroom 08,15 Jul,14,26,465,28.8,81,89,Healthy
-c08,Classroom 08,16 Jul,16,35,488,31,80,87,Healthy
-c08,Classroom 08,17 Jul,16,34,469,28.8,79,88,Healthy
-c08,Classroom 08,18 Jul,13,28,486,29.3,81,89,Healthy
-c08,Classroom 08,19 Jul,13,38,482,29.1,83,87,Healthy
-c08,Classroom 08,20 Jul,12,32,459,29.9,78,90,Healthy
-c08,Classroom 08,21 Jul,13,32,467,29.3,83,88,Healthy
-c08,Classroom 08,22 Jul,13,27,498,30.3,84,87,Healthy
-c08,Classroom 08,23 Jul,14,27,507,30.7,85,86,Healthy
-c09,Classroom 09,10 Jul,13,27,456,28.6,86,87,Healthy
-c09,Classroom 09,11 Jul,11,27,446,28.7,80,90,Healthy
-c09,Classroom 09,12 Jul,10,26,438,30.3,80,91,Healthy
-c09,Classroom 09,13 Jul,12,31,452,28.1,87,87,Healthy
-c09,Classroom 09,14 Jul,10,30,450,29.9,86,88,Healthy
-c09,Classroom 09,15 Jul,12,28,472,30,82,89,Healthy
-c09,Classroom 09,16 Jul,12,32,454,28.4,80,90,Healthy
-c09,Classroom 09,17 Jul,11,29,424,29.9,85,89,Healthy
-c09,Classroom 09,18 Jul,12,25,422,28.7,87,88,Healthy
-c09,Classroom 09,19 Jul,10,30,461,29.6,80,90,Healthy
-c09,Classroom 09,20 Jul,14,32,449,28.4,79,89,Healthy
-c09,Classroom 09,21 Jul,13,32,469,28.9,81,89,Healthy
-c09,Classroom 09,22 Jul,14,25,439,28.7,79,90,Healthy
-c09,Classroom 09,23 Jul,14,29,471,29.1,81,88,Healthy
-c10,Classroom 10,10 Jul,16,36,519,29.9,75,88,Healthy
-c10,Classroom 10,11 Jul,19,35,527,32.4,76,85,Healthy
-c10,Classroom 10,12 Jul,15,32,519,31.9,74,88,Healthy
-c10,Classroom 10,13 Jul,16,41,498,32.5,74,86,Healthy
-c10,Classroom 10,14 Jul,15,43,509,32.3,80,85,Healthy
-c10,Classroom 10,15 Jul,17,32,485,31.5,75,87,Healthy
-c10,Classroom 10,16 Jul,19,32,491,32.2,80,85,Healthy
-c10,Classroom 10,17 Jul,19,39,515,31.4,72,86,Healthy
-c10,Classroom 10,18 Jul,19,33,493,31.5,76,86,Healthy
-c10,Classroom 10,19 Jul,17,35,513,30.4,77,87,Healthy
-c10,Classroom 10,20 Jul,19,34,510,30.3,79,86,Healthy
-c10,Classroom 10,21 Jul,19,34,476,32,79,85,Healthy
-c10,Classroom 10,22 Jul,17,34,518,30.5,74,88,Healthy
-c10,Classroom 10,23 Jul,16,33,509,31,76,87,Healthy
+c01,C01,18 Jun Jul,10.9,20,476,30.1,80,96,Healthy
+c01,C01,24 Jun Jul,10.1,18,464,28.4,80,96,Healthy
+c01,C01,30 Jun Jul,9.2,17,452,29.3,80,96,Healthy
+c01,C01,6 Jul Jul,8.5,15,472,29.5,85,94,Healthy
+c01,C01,12 Jul Jul,8,14,462,28.6,84,94,Healthy
+c01,C01,18 Jul Jul,8.3,15,478,29.8,79,96,Healthy
+c01,C01,24 Jul Jul,9.1,16,470,29.9,80,96,Healthy
+c01,C01,30 Jul Jul,10,18,470,30.1,84,94,Healthy
+c01,C01,5 Aug Jul,10.9,20,452,29.7,85,94,Healthy
+c01,C01,11 Aug Jul,11.7,21,454,30.1,85,94,Healthy
+c01,C01,17 Aug Jul,12.5,22,468,30.7,83,94,Healthy
+c01,C01,21 Aug Jul,13.1,23,473,29.8,79,96,Healthy
+c01,C01,26 Aug Jul,13.6,24,457,29.6,84,94,Healthy
+c01,C01,30 Aug Jul,14,25,483,30.7,82,95,Healthy
+c02,C02,18 Jun Jul,12.1,21,481,31.1,82,94,Healthy
+c02,C02,24 Jun Jul,11.2,20,472,29.1,78,97,Healthy
+c02,C02,30 Jun Jul,10.2,18,503,29.6,77,97,Healthy
+c02,C02,6 Jul Jul,9.4,17,488,29.9,76,98,Healthy
+c02,C02,12 Jul Jul,8.9,16,491,30.8,78,96,Healthy
+c02,C02,18 Jul Jul,9.2,16,484,30.3,79,96,Healthy
+c02,C02,24 Jul Jul,10.1,18,468,31.3,77,96,Healthy
+c02,C02,30 Jul Jul,11.1,19,482,29.7,79,96,Healthy
+c02,C02,5 Aug Jul,12.1,21,475,30.5,82,95,Healthy
+c02,C02,11 Aug Jul,12.9,23,473,29.9,78,97,Healthy
+c02,C02,17 Aug Jul,13.8,24,493,29.4,82,95,Healthy
+c02,C02,21 Aug Jul,14.5,25,492,30.5,76,97,Healthy
+c02,C02,26 Aug Jul,15,26,495,29.1,80,96,Healthy
+c02,C02,30 Aug Jul,15.5,27,499,30.2,80,96,Healthy
+c03,C03 · Saboo Siddiqui School,18 Jun Jul,9.9,17,435,28,85,94,Healthy
+c03,C03 · Saboo Siddiqui School,24 Jun Jul,9.1,16,467,28.1,84,94,Healthy
+c03,C03 · Saboo Siddiqui School,30 Jun Jul,8.3,14,463,28.2,82,95,Healthy
+c03,C03 · Saboo Siddiqui School,6 Jul Jul,7.7,13,452,28.5,81,96,Healthy
+c03,C03 · Saboo Siddiqui School,12 Jul Jul,7.3,13,466,28.9,86,94,Healthy
+c03,C03 · Saboo Siddiqui School,18 Jul Jul,7.5,13,439,29.2,81,96,Healthy
+c03,C03 · Saboo Siddiqui School,24 Jul Jul,8.2,14,452,28.5,83,95,Healthy
+c03,C03 · Saboo Siddiqui School,30 Jul Jul,9.1,16,442,30,83,95,Healthy
+c03,C03 · Saboo Siddiqui School,5 Aug Jul,9.9,17,446,29.7,87,93,Healthy
+c03,C03 · Saboo Siddiqui School,11 Aug Jul,10.6,18,442,28.1,85,94,Healthy
+c03,C03 · Saboo Siddiqui School,17 Aug Jul,11.3,20,466,28.8,81,96,Healthy
+c03,C03 · Saboo Siddiqui School,21 Aug Jul,11.8,21,458,29.5,81,96,Healthy
+c03,C03 · Saboo Siddiqui School,26 Aug Jul,12.3,21,444,29.3,83,95,Healthy
+c03,C03 · Saboo Siddiqui School,30 Aug Jul,12.6,22,462,28.1,86,94,Healthy
+c04,C04 · Saboo Siddiqui Junior College,18 Jun Jul,10.3,18,468,28.6,82,95,Healthy
+c04,C04 · Saboo Siddiqui Junior College,24 Jun Jul,9.5,17,468,28.4,84,94,Healthy
+c04,C04 · Saboo Siddiqui Junior College,30 Jun Jul,8.7,15,467,28.2,81,96,Healthy
+c04,C04 · Saboo Siddiqui Junior College,6 Jul Jul,8,14,459,28.5,80,96,Healthy
+c04,C04 · Saboo Siddiqui Junior College,12 Jul Jul,7.6,13,449,28.3,82,95,Healthy
+c04,C04 · Saboo Siddiqui Junior College,18 Jul Jul,7.8,14,473,29.3,84,94,Healthy
+c04,C04 · Saboo Siddiqui Junior College,24 Jul Jul,8.6,15,479,29.5,83,95,Healthy
+c04,C04 · Saboo Siddiqui Junior College,30 Jul Jul,9.4,16,445,29.1,80,96,Healthy
+c04,C04 · Saboo Siddiqui Junior College,5 Aug Jul,10.3,18,460,30.1,86,94,Healthy
+c04,C04 · Saboo Siddiqui Junior College,11 Aug Jul,11,19,453,29.9,80,96,Healthy
+c04,C04 · Saboo Siddiqui Junior College,17 Aug Jul,11.8,21,445,29.6,82,95,Healthy
+c04,C04 · Saboo Siddiqui Junior College,21 Aug Jul,12.3,22,468,29.8,81,96,Healthy
+c04,C04 · Saboo Siddiqui Junior College,26 Aug Jul,12.8,22,473,28.4,80,96,Healthy
+c04,C04 · Saboo Siddiqui Junior College,30 Aug Jul,13.2,23,469,29.6,80,96,Healthy
+c05,C05 · Mahatma Gandhi School,18 Jun Jul,9.2,16,438,28.5,83,95,Healthy
+c05,C05 · Mahatma Gandhi School,24 Jun Jul,8.5,15,442,28,88,93,Healthy
+c05,C05 · Mahatma Gandhi School,30 Jun Jul,7.8,14,445,29.8,84,94,Healthy
+c05,C05 · Mahatma Gandhi School,6 Jul Jul,7.2,13,440,27.7,84,94,Healthy
+c05,C05 · Mahatma Gandhi School,12 Jul Jul,6.8,12,442,29.3,88,93,Healthy
+c05,C05 · Mahatma Gandhi School,18 Jul Jul,7,12,445,28.7,84,94,Healthy
+c05,C05 · Mahatma Gandhi School,24 Jul Jul,7.7,14,443,29.7,87,93,Healthy
+c05,C05 · Mahatma Gandhi School,30 Jul Jul,8.5,15,459,30,89,92,Healthy
+c05,C05 · Mahatma Gandhi School,5 Aug Jul,9.2,16,448,29.9,89,92,Healthy
+c05,C05 · Mahatma Gandhi School,11 Aug Jul,9.9,17,438,28.7,85,94,Healthy
+c05,C05 · Mahatma Gandhi School,17 Aug Jul,10.5,19,436,29.6,87,93,Healthy
+c05,C05 · Mahatma Gandhi School,21 Aug Jul,11,20,451,29.4,84,94,Healthy
+c05,C05 · Mahatma Gandhi School,26 Aug Jul,11.5,20,439,29.2,88,93,Healthy
+c05,C05 · Mahatma Gandhi School,30 Aug Jul,11.8,21,450,28.1,84,94,Healthy
+c06,C06,18 Jun Jul,12.7,22,514,30.8,79,96,Healthy
+c06,C06,24 Jun Jul,11.8,20,483,30,80,96,Healthy
+c06,C06,30 Jun Jul,10.7,19,489,31.4,75,97,Healthy
+c06,C06,6 Jul Jul,9.9,17,487,31.8,75,97,Healthy
+c06,C06,12 Jul Jul,9.4,16,503,30.4,76,97,Healthy
+c06,C06,18 Jul Jul,9.7,17,482,30.6,79,96,Healthy
+c06,C06,24 Jul Jul,10.6,18,512,30,79,96,Healthy
+c06,C06,30 Jul Jul,11.7,20,504,30.9,78,96,Healthy
+c06,C06,5 Aug Jul,12.7,22,504,29.7,80,96,Healthy
+c06,C06,11 Aug Jul,13.6,24,489,29.8,79,96,Healthy
+c06,C06,17 Aug Jul,14.6,25,493,29.6,79,96,Healthy
+c06,C06,21 Aug Jul,15.3,26,503,31.4,76,96,Healthy
+c06,C06,26 Aug Jul,15.8,27,510,30,78,96,Healthy
+c06,C06,30 Aug Jul,16.3,28,498,31.3,76,96,Healthy
+c07,C07 · Bandra,18 Jun Jul,11.3,20,479,30.4,81,95,Healthy
+c07,C07 · Bandra,24 Jun Jul,10.5,19,492,29.3,78,97,Healthy
+c07,C07 · Bandra,30 Jun Jul,9.6,17,463,30.3,79,96,Healthy
+c07,C07 · Bandra,6 Jul Jul,8.9,16,464,30.7,80,95,Healthy
+c07,C07 · Bandra,12 Jul Jul,8.3,15,455,28.8,83,95,Healthy
+c07,C07 · Bandra,18 Jul Jul,8.6,16,488,29.7,80,96,Healthy
+c07,C07 · Bandra,24 Jul Jul,9.5,17,470,29.9,84,94,Healthy
+c07,C07 · Bandra,30 Jul Jul,10.4,19,477,29,80,96,Healthy
+c07,C07 · Bandra,5 Aug Jul,11.3,20,488,29.1,84,94,Healthy
+c07,C07 · Bandra,11 Aug Jul,12.1,22,470,30.7,79,96,Healthy
+c07,C07 · Bandra,17 Aug Jul,13,23,479,29.4,78,97,Healthy
+c07,C07 · Bandra,21 Aug Jul,13.6,24,483,30.6,80,96,Healthy
+c07,C07 · Bandra,26 Aug Jul,14.1,25,471,30.5,80,96,Healthy
+c07,C07 · Bandra,30 Aug Jul,14.5,26,475,29.4,81,96,Healthy
+c08,C08 · Maratha Mandir,18 Jun Jul,12.3,23,481,31.3,76,97,Healthy
+c08,C08 · Maratha Mandir,24 Jun Jul,11.4,21,499,29.9,76,98,Healthy
+c08,C08 · Maratha Mandir,30 Jun Jul,10.4,19,473,30.5,76,97,Healthy
+c08,C08 · Maratha Mandir,6 Jul Jul,9.6,18,478,31,77,96,Healthy
+c08,C08 · Maratha Mandir,12 Jul Jul,9.1,17,481,30.9,77,96,Healthy
+c08,C08 · Maratha Mandir,18 Jul Jul,9.4,17,492,30.1,81,96,Healthy
+c08,C08 · Maratha Mandir,24 Jul Jul,10.3,19,505,31.2,75,97,Healthy
+c08,C08 · Maratha Mandir,30 Jul Jul,11.3,21,487,30.9,76,97,Healthy
+c08,C08 · Maratha Mandir,5 Aug Jul,12.3,23,471,29.9,81,96,Healthy
+c08,C08 · Maratha Mandir,11 Aug Jul,13.2,24,488,30.4,78,96,Healthy
+c08,C08 · Maratha Mandir,17 Aug Jul,14.1,26,503,30.4,76,97,Healthy
+c08,C08 · Maratha Mandir,21 Aug Jul,14.8,27,500,31.2,78,96,Healthy
+c08,C08 · Maratha Mandir,26 Aug Jul,15.3,28,469,29.9,75,98,Healthy
+c08,C08 · Maratha Mandir,30 Aug Jul,15.8,29,488,31.3,80,95,Healthy
+c09,C09,18 Jun Jul,11.6,20,494,28.9,83,95,Healthy
+c09,C09,24 Jun Jul,10.7,19,478,29.6,79,96,Healthy
+c09,C09,30 Jun Jul,9.8,17,494,29.8,79,96,Healthy
+c09,C09,6 Jul Jul,9,16,464,30.3,79,96,Healthy
+c09,C09,12 Jul Jul,8.5,15,480,29.7,82,95,Healthy
+c09,C09,18 Jul Jul,8.8,16,468,29.7,79,96,Healthy
+c09,C09,24 Jul Jul,9.7,17,473,29.1,77,97,Healthy
+c09,C09,30 Jul Jul,10.6,19,469,29.5,83,95,Healthy
+c09,C09,5 Aug Jul,11.6,20,464,29.7,82,95,Healthy
+c09,C09,11 Aug Jul,12.4,22,477,29.3,83,95,Healthy
+c09,C09,17 Aug Jul,13.3,23,460,30.5,80,96,Healthy
+c09,C09,21 Aug Jul,13.9,24,488,30.9,80,95,Healthy
+c09,C09,26 Aug Jul,14.4,25,479,30.8,82,95,Healthy
+c09,C09,30 Aug Jul,14.8,26,474,29.8,83,95,Healthy
+c10,C10 · Vatsalya,18 Jun Jul,13,22,501,30.2,77,97,Healthy
+c10,C10 · Vatsalya,24 Jun Jul,12,20,489,30.6,76,97,Healthy
+c10,C10 · Vatsalya,30 Jun Jul,11,19,509,30.5,75,98,Healthy
+c10,C10 · Vatsalya,6 Jul Jul,10.1,17,481,31,76,97,Healthy
+c10,C10 · Vatsalya,12 Jul Jul,9.5,16,511,29.8,75,98,Healthy
+c10,C10 · Vatsalya,18 Jul Jul,9.9,17,515,30.5,79,96,Healthy
+c10,C10 · Vatsalya,24 Jul Jul,10.8,18,512,30.8,74,98,Healthy
+c10,C10 · Vatsalya,30 Jul Jul,11.9,20,483,31.8,77,96,Healthy
+c10,C10 · Vatsalya,5 Aug Jul,13,22,489,30.9,78,96,Healthy
+c10,C10 · Vatsalya,11 Aug Jul,13.9,24,499,31.8,75,97,Healthy
+c10,C10 · Vatsalya,17 Aug Jul,14.8,25,487,32,78,95,Healthy
+c10,C10 · Vatsalya,21 Aug Jul,15.5,26,510,31.9,77,95,Healthy
+c10,C10 · Vatsalya,26 Aug Jul,16.1,27,481,30.6,76,97,Healthy
+c10,C10 · Vatsalya,30 Aug Jul,16.6,28,491,32.1,73,96,Healthy

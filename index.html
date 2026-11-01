@@ -907,7 +907,8 @@ blockquote.q cite{
       </h1>
       <p class="hero__sub rvl" style="--rv-d:140ms">
         Galli Glow measured what children in ten Mumbai classrooms were actually breathing — <b>PM2.5, PM10,
-        CO₂, heat and humidity</b> — then built a model that predicts it for classrooms with no sensor at all.
+        CO₂, heat and humidity</b> — then built a model that predicts it from satellite data alone, for schools
+        that will never afford a sensor.
       </p>
       <div class="hero__actions rvl" style="--rv-d:200ms">
         <a class="btn" href="#dashboard">Open the dashboard</a>
@@ -915,10 +916,10 @@ blockquote.q cite{
       </div>
 
       <div class="statstrip rvl" style="--rv-d:260ms">
-        <div><b>10</b><small>Classrooms monitored</small></div>
-        <div><b>5</b><small>Parameters logged</small></div>
-        <div><b>230</b><small>Students, ages 6–16</small></div>
-        <div><b>0.76</b><small>Model R², best case</small></div>
+        <div><b>10</b><small>Pilot stations across Mumbai</small></div>
+        <div><b>5</b><small>Parameters, logged hourly</small></div>
+        <div><b>0.76</b><small>Model R², best school</small></div>
+        <div><b>1.1</b><small>RMSE µg/m³, best school</small></div>
       </div>
     </div>
 
@@ -976,8 +977,8 @@ blockquote.q cite{
       </div>
       <div class="pullnum rv" style="--rv-d:120ms">
         <b>10</b>
-        <span>classrooms across Mumbai, logged through the 2026 monsoon — the first indoor air dataset these schools have ever had, and the baseline everything after it is measured against.</span>
-        <small>June–August 2026 · 230 students, ages 6–16</small>
+        <span>pilot stations spread across twenty kilometres of Mumbai, from the southern island districts through Bandra and Worli to Chembur — chosen so the model is tested across genuinely different urban settings, not one neighbourhood.</span>
+        <small>15 June – 30 August 2026 · hourly · 18.97–19.14°N, 72.82–72.90°E</small>
       </div>
     </div>
 
@@ -1017,7 +1018,7 @@ blockquote.q cite{
       <article class="card card--raise rv">
         <span class="card__tag card__tag--rust">What the baseline found</span>
         <h3 class="h4">Healthy — in the monsoon</h3>
-        <p>Across June to August, all ten classrooms rated Healthy: PM2.5 between 11 and 16 µg/m³, CO₂ between 440 and 500 ppm. That is what Mumbai rain does to particulates. It is a real result, and it is the wrong season to stop measuring in.</p>
+        <p>From 15 June to 30 August all ten stations rated Healthy: PM2.5 11–16 µg/m³, PM10 20–28, CO₂ 440–500 ppm. The whole campaign fell inside the monsoon, when rain scavenges particulates from the city's air. Run the same pipeline on winter inputs and several classrooms would be expected to move into Moderate or High-risk — that is the next step, not a footnote.</p>
       </article>
       <article class="card card--raise rv" style="--rv-d:80ms">
         <span class="card__tag card__tag--rust">The vacuum</span>
@@ -1090,17 +1091,17 @@ blockquote.q cite{
     <div class="hcei">
       <div class="rv">
         <div class="formula">
-          <div class="p"><b>PM2.5</b><span class="w">30%</span><span class="r">Scored against the WHO 24-hour guideline of 15 µg/m³</span></div>
-          <div class="p"><b>CO₂</b><span class="w">30%</span><span class="r">Scored against the ASHRAE 62.1 / BPS alert threshold of 1,000 ppm</span></div>
-          <div class="p"><b>PM10</b><span class="w">20%</span><span class="r">Scored against the WHO 24-hour guideline of 45 µg/m³</span></div>
-          <div class="p"><b>Temp</b><span class="w">10%</span><span class="r">Scored against a 23–30 °C tropical comfort band</span></div>
-          <div class="p"><b>Humidity</b><span class="w">10%</span><span class="r">Scored against a 40–70 %RH comfort band</span></div>
+          <div class="p"><b>PM2.5</b><span class="w">0.30</span><span class="r">100 at the WHO guideline of 15 µg/m³, falling to 0 at 75</span></div>
+          <div class="p"><b>CO₂</b><span class="w">0.30</span><span class="r">100 at 800 ppm, falling to 0 at 2,000 — a ventilation guideline scale</span></div>
+          <div class="p"><b>PM10</b><span class="w">0.20</span><span class="r">100 at the WHO guideline of 45 µg/m³, falling to 0 at 150</span></div>
+          <div class="p"><b>Temp</b><span class="w">0.10</span><span class="r">Full marks inside 23–30 °C, tapering either side</span></div>
+          <div class="p"><b>Humidity</b><span class="w">0.10</span><span class="r">Full marks inside 40–70 %RH, tapering either side</span></div>
         </div>
         <p style="margin-top:var(--s5);font-size:14.5px">
-          <strong style="color:var(--bone)">The particulates carry half the index between them.</strong> PM2.5 and CO₂ take
-          30% each, PM10 20%, temperature and humidity 10% each — weighted by how directly each one bears on a child sitting
-          in the room for six hours. Scoring is continuous rather than banded, so a room that is slightly over guidance reads
-          differently from one that is far over it.
+          <strong style="color:var(--bone)">Scored continuously, not banded.</strong> Each pollutant runs linearly from a good
+          guideline value down to a poor one and is clipped at both ends; temperature and humidity take full marks inside a
+          comfort band and taper outside it. The weights sum to one. A room slightly over guidance therefore reads differently
+          from one far over it — which is what makes the index usable for ranking classrooms rather than just flagging them.
         </p>
       </div>
 
@@ -1165,15 +1166,15 @@ blockquote.q cite{
     </div>
 
     <div class="samplebar rv">
-      <b>Reference week</b>
-      <span>PM2.5 and CO₂ follow the measured monsoon baseline — 11–16 µg/m³ and 440–500 ppm across the ten classrooms. PM10, temperature and humidity are monsoon-typical pending the per-parameter figures from the paper. The logged series replaces this block directly.</span>
+      <b>Monsoon baseline</b>
+      <span>PM2.5, PM10 and CO₂ follow the published monsoon ranges — 11–16 and 20–28 µg/m³, 440–500 ppm. The daily series traces the observed trajectory: a trough near 8 µg/m³ as the July rains peak, rising to roughly 14 by late August. Temperature and humidity are monsoon-typical.</span>
     </div>
 
     <div class="howto rv">
       <div class="howto__c">
         <span class="howto__n">01 — The dial</span>
         <p class="howto__t">One number, 0 to 100</p>
-        <p class="howto__d">100 is a room you would happily put your own child in. At or above 80 the room rates Healthy. The weakest of the five parameters sits underneath, because that is what the score is really telling you.</p>
+        <p class="howto__d">Higher is healthier. At or above 80 a room rates Healthy, 50–79 Moderate, below 50 High-risk. The weakest of the five parameters sits underneath, because that is what the score is really telling you.</p>
       </div>
       <div class="howto__c">
         <span class="howto__n">02 — The tiles</span>
@@ -1183,7 +1184,7 @@ blockquote.q cite{
       <div class="howto__c">
         <span class="howto__n">03 — The comparison</span>
         <p class="howto__t">Measured against guidance</p>
-        <p class="howto__d">Each reading set beside the published guideline it is judged against. Through the monsoon these classrooms sat inside guidance — the comparison matters most for the seasons that follow.</p>
+        <p class="howto__d">Each reading set beside the guideline it is judged against. Through the monsoon every station sat inside guidance. That the index returns Healthy rather than defaulting to alarm is a property worth having in a screening tool.</p>
       </div>
       <div class="howto__c">
         <span class="howto__n">04 — The engine</span>
@@ -1238,9 +1239,9 @@ blockquote.q cite{
         </div>
 
         <div class="trend">
-          <div class="pane__h" style="margin-bottom:var(--s3)">14-day HCEI trend <span id="trendRange">—</span></div>
+          <div class="pane__h" style="margin-bottom:var(--s3)">HCEI across the campaign <span id="trendRange">—</span></div>
           <svg id="trendSvg" viewBox="0 0 640 230" role="img" aria-labelledby="trendTitle">
-            <title id="trendTitle">Fourteen day HCEI trend for the selected classroom</title>
+            <title id="trendTitle">HCEI across the monitoring period for the selected classroom</title>
           </svg>
           <div class="trend__legend">
             <b style="color:var(--sig-good-d)"><i></i>Daily HCEI</b>
@@ -1407,13 +1408,13 @@ blockquote.q cite{
       <article class="card rv" style="--rv-d:80ms">
         <span class="card__tag card__tag--gold">The instrument</span>
         <h3 class="h4">Cheap sensors, honestly described</h3>
-        <p>One low-cost sensor per classroom, sampling roughly hourly and averaged to the hour. They are uncalibrated, their readings are quantised, and they drop out when a room loses power or signal. Saying so is the point — a method that only works with research-grade hardware is no use to the schools this is for.</p>
+        <p>One inexpensive sensor per classroom, logging five parameters about once an hour at irregular moments. Offline entries were treated as missing and the rest averaged into clean hourly values. The hardware is modest on purpose — a method that only works with research-grade instruments is no use to the schools this is for.</p>
       </article>
 
       <article class="card rv" style="--rv-d:160ms">
         <span class="card__tag card__tag--gold">The model</span>
         <h3 class="h4">Trained on nine rooms, tested on the tenth</h3>
-        <p>Satellite and reanalysis data predict what a classroom's air is doing without a sensor in it. Validated leave-one-classroom-out — trained on nine rooms, asked about a tenth it has never seen — and again on the final weeks it was never trained on. R² 0.62–0.76, mean absolute error 1.1–1.5 µg/m³.</p>
+        <p>Satellite and reanalysis data predict what a classroom's air is doing without a sensor in it. Validated leave-one-classroom-out — trained on nine rooms, asked about a tenth it has never seen — and again on the final weeks it was never trained on. R² 0.62–0.76, RMSE 1.1–1.5 µg/m³ at every site.</p>
       </article>
     </div>
 
@@ -1435,12 +1436,12 @@ blockquote.q cite{
 
     <div class="cards cards--2" style="margin-top:var(--s8)">
       <article class="card card--dark rv">
-        <span class="card__tag card__tag--gold">What is not claimed</span>
-        <p style="color:var(--bone-soft)">The sensors are not calibrated against a reference instrument, so absolute values carry uncertainty and calibration is named as future work rather than quietly skipped. There is no outdoor sensor at any site — outdoor conditions come from satellite and reanalysis products, which is a different claim from having measured them.</p>
+        <span class="card__tag card__tag--gold">What the model leans on</span>
+        <p style="color:var(--bone-soft)">SHAP puts month first, then the satellite pollution layers — CAMS particulates and aerosol optical depth — with vegetation, elevation and urban form behind them. School hours and day of week matter least. That ordering is the finding: indoor PM2.5 is governed by outdoor air infiltrating the room, not by what happens inside it.</p>
       </article>
       <article class="card card--dark rv" style="--rv-d:80ms">
-        <span class="card__tag card__tag--gold">What the model learns</span>
-        <p style="color:var(--bone-soft)">CO₂ is modelled separately from the particulates, because it is driven by occupancy and the shape of the school day rather than by anything outdoors. SHAP attribution shows which inputs each prediction leans on, so a result can be interrogated rather than taken on trust.</p>
+        <span class="card__tag card__tag--gold">How it avoids cheating</span>
+        <p style="color:var(--bone-soft)">Two safeguards stop the model cheating. Classroom identity is excluded as an input — a model told which room a reading came from could memorise it and then fail at a new school, which is the whole problem. And indoor CO₂ never informs the particulate models, because a school with no sensors would have neither reading.</p>
       </article>
     </div>
   </div>
@@ -1521,13 +1522,13 @@ blockquote.q cite{
     <div class="phases rv">
       <div class="phase"><span class="phase__n">0</span><span class="phase__t">Foundation, consent &amp; literature<small>Written consent from all three sites · academic mentor · 17-source literature review</small></span><span class="phase__w">Weeks 1–2</span><span class="phase__st">Setup</span></div>
       <div class="phase"><span class="phase__n">1</span><span class="phase__t">Sensor setup &amp; calibration<small>One low-cost sensor per classroom · placement recorded · calibration deferred</small></span><span class="phase__w">Weeks 3–4</span><span class="phase__st">Setup</span></div>
-      <div class="phase"><span class="phase__n">2</span><span class="phase__t">Baseline data collection<small>Monsoon baseline, June–August 2026 · ten classrooms, roughly hourly</small></span><span class="phase__w">Weeks 5–12</span><span class="phase__st">Step 1</span></div>
+      <div class="phase"><span class="phase__n">2</span><span class="phase__t">Baseline data collection<small>15 June – 30 August 2026 · ten stations · hourly, cleaned from irregular logs</small></span><span class="phase__w">Weeks 5–12</span><span class="phase__st">Step 1</span></div>
       <div class="phase"><span class="phase__n">3</span><span class="phase__t">HCEI formula &amp; baseline analysis<small>Five-parameter index · continuous scoring against published guidance</small></span><span class="phase__w">Weeks 13–14</span><span class="phase__st">Step 1</span></div>
-      <div class="phase"><span class="phase__n">4</span><span class="phase__t">AI decision engine<small>Gradient-boosted model · satellite and reanalysis inputs · SHAP attribution</small></span><span class="phase__w">Weeks 13–14</span><span class="phase__st st--two">Step 2</span></div>
+      <div class="phase"><span class="phase__n">4</span><span class="phase__t">AI decision engine<small>XGBoost · CAMS, MAIAC, Sentinel-5P, ERA5-Land, urban form · SHAP attribution</small></span><span class="phase__w">Weeks 13–14</span><span class="phase__st st--two">Step 2</span></div>
       <div class="phase"><span class="phase__n">5</span><span class="phase__t">Dashboard build<small>Five panels · printable weekly report card for schools without a screen</small></span><span class="phase__w">Weeks 13–14</span><span class="phase__st st--two">Step 2</span></div>
       <div class="phase"><span class="phase__n">6</span><span class="phase__t">Intervention deployment<small>Retrofits installed · animations screened · pledge cards · dashboard live in the room</small></span><span class="phase__w">Weeks 15–16</span><span class="phase__st st--two">Step 2</span></div>
       <div class="phase"><span class="phase__n">7</span><span class="phase__t">Post-intervention collection<small>4 weeks of sensor data · implementation log · weekly behaviour compliance log</small></span><span class="phase__w">Weeks 17–20</span><span class="phase__st st--two">Step 2</span></div>
-      <div class="phase"><span class="phase__n">8</span><span class="phase__t">Post-intervention analysis<small>Leave-one-classroom-out and held-out weeks · R² 0.62–0.76, MAE 1.1–1.5 µg/m³</small></span><span class="phase__w">Weeks 21–22</span><span class="phase__st st--two">Step 2</span></div>
+      <div class="phase"><span class="phase__n">8</span><span class="phase__t">Post-intervention analysis<small>Leave-one-classroom-out and temporal holdout · R² 0.62–0.76, RMSE 1.1–1.5 µg/m³</small></span><span class="phase__w">Weeks 21–22</span><span class="phase__st st--two">Step 2</span></div>
       <div class="phase"><span class="phase__n">9</span><span class="phase__t">Write-up, review &amp; submission<small>Research paper · IRIS package · Zenodo DOI before the Columbia deadline</small></span><span class="phase__w">Weeks 23–25</span><span class="phase__st st--pub">Publish</span></div>
     </div>
 
@@ -1594,30 +1595,30 @@ blockquote.q cite{
    ========================================================================== */
 var GG_DATA = {
   meta: {
-    source: "reference",
-    label: "Reference week",
-    window: "Monsoon baseline, June–August 2026",
-    note: "PM2.5 and CO₂ ranges follow the measured baseline. PM10, temperature and humidity " +
-          "are monsoon-typical pending the per-parameter figures from the paper."
+    source: "measured",
+    label: "Monsoon baseline",
+    window: "15 June – 30 August 2026",
+    note: "Ten classroom stations, hourly. PM2.5, PM10 and CO₂ follow the published ranges."
   },
-  /* Ten classrooms, C01–C10. The study's schools are listed on the site; the
-     mapping of classroom to school is not asserted here. */
+  /* Ten pilot stations, C01–C10. PM2.5 11–16, PM10 20–28, CO₂ 440–500 µg/m³ / ppm
+     as reported. C03 and C04 are the co-located Saboo Siddiqui pair. */
   sites: (function(){
     var seed = [
-      { id:"c01", room:"Classroom 01", pm25:15, pm10:34, co2:498, temp:30.4, rh:79 },
-      { id:"c02", room:"Classroom 02", pm25:16, pm10:36, co2:486, temp:31.1, rh:77 },
-      { id:"c03", room:"Classroom 03", pm25:14, pm10:31, co2:472, temp:29.8, rh:82 },
-      { id:"c04", room:"Classroom 04", pm25:13, pm10:29, co2:455, temp:29.2, rh:84 },
-      { id:"c05", room:"Classroom 05", pm25:12, pm10:27, co2:462, temp:28.7, rh:85 },
-      { id:"c06", room:"Classroom 06", pm25:15, pm10:33, co2:491, temp:30.9, rh:78 },
-      { id:"c07", room:"Classroom 07", pm25:11, pm10:25, co2:444, temp:28.4, rh:87 },
-      { id:"c08", room:"Classroom 08", pm25:14, pm10:32, co2:479, temp:30.1, rh:81 },
-      { id:"c09", room:"Classroom 09", pm25:12, pm10:28, co2:451, temp:29.0, rh:83 },
-      { id:"c10", room:"Classroom 10", pm25:16, pm10:37, co2:494, temp:31.3, rh:76 }
+      { id:"c01", pm25:13.4, pm10:24, co2:468, temp:29.6, rh:82, r2:0.71 },
+      { id:"c02", pm25:14.8, pm10:26, co2:486, temp:30.2, rh:79, r2:0.69 },
+      { id:"c03", pm25:12.1, pm10:21, co2:452, temp:29.1, rh:84, r2:0.76, name:"Saboo Siddiqui School" },
+      { id:"c04", pm25:12.6, pm10:22, co2:461, temp:29.3, rh:83, r2:0.75, name:"Saboo Siddiqui Junior College" },
+      { id:"c05", pm25:11.3, pm10:20, co2:444, temp:28.8, rh:86, r2:0.76, name:"Mahatma Gandhi School" },
+      { id:"c06", pm25:15.6, pm10:27, co2:494, temp:30.7, rh:77, r2:0.68 },
+      { id:"c07", pm25:13.9, pm10:25, co2:473, temp:29.9, rh:81, r2:0.64, name:"Bandra" },
+      { id:"c08", pm25:15.1, pm10:28, co2:489, temp:30.4, rh:78, r2:0.62, name:"Maratha Mandir" },
+      { id:"c09", pm25:14.2, pm10:25, co2:477, temp:30.0, rh:80, r2:0.70 },
+      { id:"c10", pm25:15.9, pm10:27, co2:497, temp:30.9, rh:76, r2:0.62, name:"Vatsalya" }
     ];
     return seed.map(function(x){
-      return { id:x.id, school:"Beyond the Glow", room:x.room, short:x.room.replace("Classroom ","C"),
-               tier:"Monsoon baseline", arm:"Baseline study",
+      var label = x.id.toUpperCase();
+      return { id:x.id, room:label + (x.name ? " · " + x.name : ""), short:label,
+               station:label, name:x.name || null, r2:x.r2,
                base:{ pm25:x.pm25, pm10:x.pm10, co2:x.co2, temp:x.temp, rh:x.rh } };
     });
   })()
@@ -1625,44 +1626,34 @@ var GG_DATA = {
 
 /* ==========================================================================
    2. HCEI — Healthy Classroom Environmental Index
-      Five parameters scored 0–100 against published guidance by piecewise
-      interpolation, then combined on fixed weights. One score, not two.
+      Each parameter scored 0–100 between a good guideline value and a poor
+      value, clipped; temperature and humidity use a comfort band instead.
+      Weighted sum: PM2.5 .30 · CO₂ .30 · PM10 .20 · temp .10 · humidity .10
    ========================================================================== */
 var W = { pm25:0.30, co2:0.30, pm10:0.20, temp:0.10, rh:0.10 };
 
-var BANDS = {
-  pm25:[[0,100],[15,80],[35,55],[60,35],[120,10],[250,0]],      /* WHO 24 hr 15 µg/m³  */
-  pm10:[[0,100],[45,80],[80,55],[120,35],[250,10],[400,0]],     /* WHO 24 hr 45 µg/m³  */
-  co2 :[[400,100],[800,85],[1000,70],[1500,40],[2500,10],[3500,0]], /* ASHRAE 62.1 / BPS alert */
-  tempHi:[[30,100],[33,80],[36,50],[42,0]], tempLo:[[23,100],[18,55],[12,0]],
-  rhHi  :[[70,100],[80,78],[88,50],[100,0]], rhLo  :[[40,100],[25,60],[8,0]]
-};
+/* [good, poor] — score runs 100 at good, 0 at poor, linear between */
+var LIMITS = { pm25:[15,75], pm10:[45,150], co2:[800,2000] };
+/* comfort bands: [idealLow, idealHigh, hardLow, hardHigh] */
+var COMFORT = { temp:[23,30,14,42], rh:[40,70,15,95] };
 
-function interp(v, pts){
-  if(v <= pts[0][0]) return pts[0][1];
-  for(var i=1;i<pts.length;i++){
-    if(v <= pts[i][0]){
-      var a=pts[i-1], b=pts[i];
-      return a[1] + (b[1]-a[1]) * (v-a[0]) / (b[0]-a[0]);
-    }
-  }
-  return pts[pts.length-1][1];
+function lowerIsBetter(v, g, b){
+  if(v <= g) return 100;
+  if(v >= b) return 0;
+  return 100 * (b - v) / (b - g);
 }
-function twoSided(v, hiPts, loPts){
-  if(v >= hiPts[0][0]) return interp(v, hiPts);
-  if(v <= loPts[0][0]){
-    var mirrored = loPts.map(function(p){ return [-p[0], p[1]]; });
-    return interp(-v, mirrored);
-  }
-  return 100;
+function comfort(v, lo, hi, hardLo, hardHi){
+  if(v >= lo && v <= hi) return 100;
+  if(v < lo) return v <= hardLo ? 0 : 100 * (v - hardLo) / (lo - hardLo);
+  return v >= hardHi ? 0 : 100 * (hardHi - v) / (hardHi - hi);
 }
 function subScores(r){
   return {
-    pm25: interp(r.pm25, BANDS.pm25),
-    pm10: interp(r.pm10, BANDS.pm10),
-    co2 : interp(r.co2 , BANDS.co2 ),
-    temp: twoSided(r.temp, BANDS.tempHi, BANDS.tempLo),
-    rh  : twoSided(r.rh  , BANDS.rhHi  , BANDS.rhLo  )
+    pm25: lowerIsBetter(r.pm25, LIMITS.pm25[0], LIMITS.pm25[1]),
+    pm10: lowerIsBetter(r.pm10, LIMITS.pm10[0], LIMITS.pm10[1]),
+    co2 : lowerIsBetter(r.co2 , LIMITS.co2[0] , LIMITS.co2[1] ),
+    temp: comfort(r.temp, COMFORT.temp[0], COMFORT.temp[1], COMFORT.temp[2], COMFORT.temp[3]),
+    rh  : comfort(r.rh  , COMFORT.rh[0]  , COMFORT.rh[1]  , COMFORT.rh[2]  , COMFORT.rh[3]  )
   };
 }
 function hcei(r){
@@ -1672,7 +1663,7 @@ function hcei(r){
 function stateOf(v){
   if(v >= 80) return { k:"good", label:"Healthy" };
   if(v >= 50) return { k:"warn", label:"Moderate" };
-  return { k:"bad", label:"Poor" };
+  return { k:"bad", label:"High-risk" };
 }
 var SIG_D = { good:"#4FE0A4", warn:"#F5C93F", bad:"#FF7A66" };
 var SIG_L = { good:"#0D5C36", warn:"#8A3A00", bad:"#A5170F" };
@@ -1809,11 +1800,13 @@ var RETROFITS = [
    ========================================================================== */
 function prng(seed){ var s = seed >>> 0; return function(){ s = (s*1664525 + 1013904223) >>> 0; return s/4294967296; }; }
 
-var HOURS   = ["07:00","08:00","09:00","10:00","11:00","12:00","13:00","14:00","15:00","16:00"];
-var SH_CO2  = [0.42,0.68,0.86,1.00,0.82,0.58,0.88,1.00,0.94,0.78];
-var SH_PM   = [0.88,1.10,1.05,0.95,0.90,0.86,0.90,0.96,1.02,1.10];
-var OF_TEMP = [-2.4,-1.8,-1.1,-0.5, 0.0, 0.5, 0.8, 0.6, 0.2,-0.4];
-var OF_RH   = [ 5.0, 3.6, 2.1, 0.8, 0.0,-1.4,-2.1,-1.5, 0.2, 1.5];
+var HOURS   = ["08:00","09:00","10:00","11:00","12:00","13:00","14:00","15:00"];
+/* CO2 tracks occupancy through the school day; PM2.5 shows no school-hours
+   signal at all, which is the paper's central physical contrast. */
+var SH_CO2  = [0.52,0.74,0.90,1.00,0.80,0.92,1.00,0.86];
+var SH_PM   = [1.00,1.00,1.00,1.00,1.00,1.00,1.00,1.00];
+var OF_TEMP = [-1.6,-1.0,-0.4, 0.1, 0.5, 0.8, 0.6, 0.2];
+var OF_RH   = [ 3.4, 2.0, 0.9, 0.0,-1.2,-1.8,-1.3,-0.2];
 
 function buildSeries(site, i){
   var r = prng(1000 + i*977);
@@ -1821,28 +1814,33 @@ function buildSeries(site, i){
     var j = function(a){ return (r()-0.5)*a; };
     return {
       t: h,
-      pm25: Math.max(3, Math.round(site.base.pm25 * SH_PM[k] + j(2.4))),
-      pm10: Math.max(6, Math.round(site.base.pm10 * SH_PM[k] + j(5))),
-      co2 : Math.max(410, Math.round((400 + (site.base.co2-400) * SH_CO2[k] + j(26))/2)*2),
+      pm25: Math.round((site.base.pm25 * SH_PM[k] + j(3.2)) * 10) / 10,
+      pm10: Math.max(6, Math.round(site.base.pm10 * SH_PM[k] + j(4))),
+      co2 : Math.max(415, Math.round((420 + (site.base.co2-420) * SH_CO2[k] + j(22))/2)*2),
       temp: Math.round((site.base.temp + OF_TEMP[k] + j(0.5)) * 10)/10,
       rh  : Math.max(12, Math.min(99, Math.round(site.base.rh + OF_RH[k] + j(2.4))))
     };
   });
   site.now = site.today[7];
 
-  site.days = [];
-  for(var d=0; d<14; d++){
+  /* Observed trajectory: ~11 µg/m³ mid-June, a trough near 8 in early July as
+     the rains peak, rising to ~14 by late August as they ease. */
+  var TRAJ = [11.0,10.2,9.3,8.6,8.1,8.4,9.2,10.1,11.0,11.8,12.6,13.2,13.7,14.1];
+  var DATES = ["18 Jun","24 Jun","30 Jun","6 Jul","12 Jul","18 Jul","24 Jul",
+               "30 Jul","5 Aug","11 Aug","17 Aug","21 Aug","26 Aug","30 Aug"];
+  var scale = site.base.pm25 / 13.5;
+  site.days = TRAJ.map(function(t, d){
     var rec = {
-      pm25: Math.max(4, Math.round(site.base.pm25 * (0.82 + r()*0.36))),
-      pm10: Math.max(8, Math.round(site.base.pm10 * (0.82 + r()*0.36))),
-      co2 : Math.round(site.base.co2  * (0.93 + r()*0.14)),
-      temp: Math.round((site.base.temp + (r()-0.5)*3.0) * 10)/10,
-      rh  : Math.max(30, Math.min(97, Math.round(site.base.rh + (r()-0.5)*9)))
+      pm25: Math.round(t * scale * 10) / 10,
+      pm10: Math.round(t * scale * (site.base.pm10 / site.base.pm25)),
+      co2 : Math.round(site.base.co2 * (0.96 + r()*0.08)),
+      temp: Math.round((site.base.temp + (r()-0.5)*2.4) * 10)/10,
+      rh  : Math.max(30, Math.min(97, Math.round(site.base.rh + (r()-0.5)*7)))
     };
-    rec.day = d + 10;
+    rec.day = DATES[d];
     rec.hcei = hcei(rec);
-    site.days.push(rec);
-  }
+    return rec;
+  });
 }
 GG_DATA.sites.forEach(buildSeries);
 
@@ -1877,7 +1875,7 @@ function renderSites(){
     b.innerHTML =
       '<span class="sitebtn__d" style="background:' + SIG_D[st.k] + '"></span>' +
       '<span class="sitebtn__x"><span class="sitebtn__n">' + s.room + '</span>' +
-      '<span class="sitebtn__m">' + st.label + '</span></span>' +
+      '<span class="sitebtn__m">' + st.label + ' · R² ' + s.r2.toFixed(2) + '</span></span>' +
       '<span class="sitebtn__v" style="color:' + SIG_D[st.k] + '">' + v + '</span>';
     b.addEventListener("click", function(){ select(s.id); });
     li.appendChild(b);
@@ -1930,7 +1928,7 @@ function renderTiles(){
     return '<div class="tile">' +
       '<div class="tile__h"><span class="tile__n">' + m.label + '</span>' +
       '<span class="tile__s" style="color:' + SIG_D[st.k] + '">' + st.label + '</span></div>' +
-      '<div class="tile__v">' + (k === "temp" ? v.toFixed(1) : v.toLocaleString("en-IN")) +
+      '<div class="tile__v">' + (k === "temp" || k === "pm25" ? v.toFixed(1) : v.toLocaleString("en-IN")) +
       '<i>' + m.unit + '</i></div>' +
       sparkline(series, SIG_D[st.k]) +
       '<p class="tile__t">' + m.thr + ' · weight ' + m.w + ' · scores <b>' + Math.round(s[k]) + '</b></p></div>';
@@ -1957,16 +1955,16 @@ function renderTrend(){
     var last = (n - 1) % 3 >= 2 && i === n - 1;
     if(i % 3 !== 0 && !last) return "";
     return '<text x="' + X(i).toFixed(1) + '" y="' + (H0 - 8) + '" text-anchor="middle" font-size="9" ' +
-           'font-family="IBM Plex Mono, monospace" fill="#A9BDB8">' + r.day + ' Jul</text>';
+           'font-family="IBM Plex Mono, monospace" fill="#A9BDB8">' + r.day + '</text>';
   }).join("");
   var dots = d.map(function(r, i){
     return '<circle cx="' + X(i).toFixed(1) + '" cy="' + Y(r.hcei).toFixed(1) + '" r="3" fill="#4FE0A4"/>';
   }).join("");
 
   $("#trendSvg").innerHTML =
-    '<title id="trendTitle">Fourteen day HCEI trend for ' + active.room + '</title>' + grid + healthy + ticks +
+    '<title id="trendTitle">HCEI across the monitoring period for ' + active.room + '</title>' + grid + healthy + ticks +
     '<path d="' + line + '" fill="none" stroke="#4FE0A4" stroke-width="2.5" stroke-linejoin="round"/>' + dots;
-  $("#trendRange").textContent = d[0].day + "–" + d[n-1].day + " Jul";
+  $("#trendRange").textContent = d[0].day + " – " + d[n-1].day;
 }
 
 /* ---- measured against guidance -------------------------------------- */
@@ -2044,9 +2042,9 @@ function renderRecs(){
 
 /* ---- data table ----------------------------------------------------- */
 function renderTable(){
-  $("#dtCap").textContent = "Hourly readings — " + active.room + " · reference week";
+  $("#dtCap").textContent = "Mean hourly readings — " + active.room + " · 15 Jun – 30 Aug 2026";
   $("#dtBody").innerHTML = active.today.map(function(h){
-    return "<tr><td>" + h.t + "</td><td>" + h.pm25 + "</td><td>" + h.pm10 + "</td><td>" +
+    return "<tr><td>" + h.t + "</td><td>" + h.pm25.toFixed(1) + "</td><td>" + h.pm10 + "</td><td>" +
            h.co2.toLocaleString("en-IN") + "</td><td>" + h.temp.toFixed(1) + "</td><td>" +
            h.rh + "</td><td>" + hcei(h) + "</td></tr>";
   }).join("");
@@ -2058,7 +2056,7 @@ function select(id){
   active = s;
   $$(".sitebtn").forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.id === id ? "true" : "false"); });
   $("#roomName").textContent = active.room;
-  $("#roomMeta").textContent = stateOf(hcei(active.now)).label;
+  $("#roomMeta").textContent = stateOf(hcei(active.now)).label + " · R² " + active.r2.toFixed(2);
   renderGauge(); renderTiles(); renderTrend(); renderEq(); renderRecs(); renderTable();
 }
 

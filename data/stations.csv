@@ -1,0 +1,11 @@
+﻿station_id,station,school,r2_leave_one_out,baseline_pm25_ugm3,baseline_pm10_ugm3,baseline_co2_ppm,baseline_temp_c,baseline_rh_pct,hcei_peak_occupancy,rating
+c01,C01,,0.71,13.4,24,468,29.6,82,96,Healthy
+c02,C02,,0.69,14.8,26,486,30.2,79,96,Healthy
+c03,C03,Saboo Siddiqui School,0.76,12.1,21,452,29.1,84,94,Healthy
+c04,C04,Saboo Siddiqui Junior College,0.75,12.6,22,461,29.3,83,95,Healthy
+c05,C05,Mahatma Gandhi School,0.76,11.3,20,444,28.8,86,94,Healthy
+c06,C06,,0.68,15.6,27,494,30.7,77,96,Healthy
+c07,C07,Bandra,0.64,13.9,25,473,29.9,81,95,Healthy
+c08,C08,Maratha Mandir,0.62,15.1,28,489,30.4,78,97,Healthy
+c09,C09,,0.7,14.2,25,477,30,80,96,Healthy
+c10,C10,Vatsalya,0.62,15.9,27,497,30.9,76,97,Healthy

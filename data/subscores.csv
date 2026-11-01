@@ -1,51 +1,51 @@
 ﻿classroom_id,classroom,parameter,reading,unit,sub_score,weight,guideline
-c01,Classroom 01,PM2.5,14,µg/m³,81,0.3,WHO 24 hr 15
-c01,Classroom 01,PM10,31,µg/m³,86,0.2,WHO 24 hr 45
-c01,Classroom 01,CO₂,490,ppm,97,0.3,"ASHRAE alert 1,000"
-c01,Classroom 01,Temp,31,°C,93,0.1,Comfort 23–30
-c01,Classroom 01,RH,76,%,87,0.1,Comfort 40–70
-c02,Classroom 02,PM2.5,16,µg/m³,79,0.3,WHO 24 hr 15
-c02,Classroom 02,PM10,32,µg/m³,86,0.2,WHO 24 hr 45
-c02,Classroom 02,CO₂,480,ppm,97,0.3,"ASHRAE alert 1,000"
-c02,Classroom 02,Temp,31.6,°C,89,0.1,Comfort 23–30
-c02,Classroom 02,RH,75,%,89,0.1,Comfort 40–70
-c03,Classroom 03,PM2.5,13,µg/m³,83,0.3,WHO 24 hr 15
-c03,Classroom 03,PM10,32,µg/m³,86,0.2,WHO 24 hr 45
-c03,Classroom 03,CO₂,468,ppm,97,0.3,"ASHRAE alert 1,000"
-c03,Classroom 03,Temp,30.6,°C,96,0.1,Comfort 23–30
-c03,Classroom 03,RH,80,%,78,0.1,Comfort 40–70
-c04,Classroom 04,PM2.5,14,µg/m³,81,0.3,WHO 24 hr 15
-c04,Classroom 04,PM10,29,µg/m³,87,0.2,WHO 24 hr 45
-c04,Classroom 04,CO₂,454,ppm,98,0.3,"ASHRAE alert 1,000"
-c04,Classroom 04,Temp,29.9,°C,100,0.1,Comfort 23–30
-c04,Classroom 04,RH,83,%,68,0.1,Comfort 40–70
-c05,Classroom 05,PM2.5,11,µg/m³,85,0.3,WHO 24 hr 15
-c05,Classroom 05,PM10,27,µg/m³,88,0.2,WHO 24 hr 45
-c05,Classroom 05,CO₂,464,ppm,98,0.3,"ASHRAE alert 1,000"
-c05,Classroom 05,Temp,29.3,°C,100,0.1,Comfort 23–30
-c05,Classroom 05,RH,84,%,64,0.1,Comfort 40–70
-c06,Classroom 06,PM2.5,13,µg/m³,83,0.3,WHO 24 hr 15
-c06,Classroom 06,PM10,32,µg/m³,86,0.2,WHO 24 hr 45
-c06,Classroom 06,CO₂,494,ppm,96,0.3,"ASHRAE alert 1,000"
-c06,Classroom 06,Temp,31.4,°C,91,0.1,Comfort 23–30
-c06,Classroom 06,RH,77,%,85,0.1,Comfort 40–70
-c07,Classroom 07,PM2.5,11,µg/m³,85,0.3,WHO 24 hr 15
-c07,Classroom 07,PM10,24,µg/m³,89,0.2,WHO 24 hr 45
-c07,Classroom 07,CO₂,450,ppm,98,0.3,"ASHRAE alert 1,000"
-c07,Classroom 07,Temp,28.8,°C,100,0.1,Comfort 23–30
-c07,Classroom 07,RH,87,%,54,0.1,Comfort 40–70
-c08,Classroom 08,PM2.5,12,µg/m³,84,0.3,WHO 24 hr 15
-c08,Classroom 08,PM10,30,µg/m³,87,0.2,WHO 24 hr 45
-c08,Classroom 08,CO₂,488,ppm,97,0.3,"ASHRAE alert 1,000"
-c08,Classroom 08,Temp,30.9,°C,94,0.1,Comfort 23–30
-c08,Classroom 08,RH,79,%,80,0.1,Comfort 40–70
-c09,Classroom 09,PM2.5,12,µg/m³,84,0.3,WHO 24 hr 15
-c09,Classroom 09,PM10,25,µg/m³,89,0.2,WHO 24 hr 45
-c09,Classroom 09,CO₂,462,ppm,98,0.3,"ASHRAE alert 1,000"
-c09,Classroom 09,Temp,29.7,°C,100,0.1,Comfort 23–30
-c09,Classroom 09,RH,81,%,75,0.1,Comfort 40–70
-c10,Classroom 10,PM2.5,14,µg/m³,81,0.3,WHO 24 hr 15
-c10,Classroom 10,PM10,33,µg/m³,85,0.2,WHO 24 hr 45
-c10,Classroom 10,CO₂,482,ppm,97,0.3,"ASHRAE alert 1,000"
-c10,Classroom 10,Temp,31.9,°C,87,0.1,Comfort 23–30
-c10,Classroom 10,RH,74,%,91,0.1,Comfort 40–70
+c01,C01,PM2.5,13,µg/m³,100,0.3,WHO 24 hr 15
+c01,C01,PM10,23,µg/m³,100,0.2,WHO 24 hr 45
+c01,C01,CO₂,454,ppm,100,0.3,"ASHRAE alert 1,000"
+c01,C01,Temp,29.8,°C,100,0.1,Comfort 23–30
+c01,C01,RH,81,%,56,0.1,Comfort 40–70
+c02,C02,PM2.5,16.1,µg/m³,98,0.3,WHO 24 hr 15
+c02,C02,PM10,24,µg/m³,100,0.2,WHO 24 hr 45
+c02,C02,CO₂,472,ppm,100,0.3,"ASHRAE alert 1,000"
+c02,C02,Temp,30.3,°C,98,0.1,Comfort 23–30
+c02,C02,RH,78,%,68,0.1,Comfort 40–70
+c03,C03 · Saboo Siddiqui School,PM2.5,11.9,µg/m³,100,0.3,WHO 24 hr 15
+c03,C03 · Saboo Siddiqui School,PM10,23,µg/m³,100,0.2,WHO 24 hr 45
+c03,C03 · Saboo Siddiqui School,CO₂,444,ppm,100,0.3,"ASHRAE alert 1,000"
+c03,C03 · Saboo Siddiqui School,Temp,29.5,°C,100,0.1,Comfort 23–30
+c03,C03 · Saboo Siddiqui School,RH,84,%,44,0.1,Comfort 40–70
+c04,C04 · Saboo Siddiqui Junior College,PM2.5,14,µg/m³,100,0.3,WHO 24 hr 15
+c04,C04 · Saboo Siddiqui Junior College,PM10,23,µg/m³,100,0.2,WHO 24 hr 45
+c04,C04 · Saboo Siddiqui Junior College,CO₂,454,ppm,100,0.3,"ASHRAE alert 1,000"
+c04,C04 · Saboo Siddiqui Junior College,Temp,29.6,°C,100,0.1,Comfort 23–30
+c04,C04 · Saboo Siddiqui Junior College,RH,83,%,48,0.1,Comfort 40–70
+c05,C05 · Mahatma Gandhi School,PM2.5,11.2,µg/m³,100,0.3,WHO 24 hr 15
+c05,C05 · Mahatma Gandhi School,PM10,21,µg/m³,100,0.2,WHO 24 hr 45
+c05,C05 · Mahatma Gandhi School,CO₂,442,ppm,100,0.3,"ASHRAE alert 1,000"
+c05,C05 · Mahatma Gandhi School,Temp,29,°C,100,0.1,Comfort 23–30
+c05,C05 · Mahatma Gandhi School,RH,86,%,36,0.1,Comfort 40–70
+c06,C06,PM2.5,14,µg/m³,100,0.3,WHO 24 hr 15
+c06,C06,PM10,27,µg/m³,100,0.2,WHO 24 hr 45
+c06,C06,CO₂,486,ppm,100,0.3,"ASHRAE alert 1,000"
+c06,C06,Temp,30.8,°C,93,0.1,Comfort 23–30
+c06,C06,RH,78,%,68,0.1,Comfort 40–70
+c07,C07 · Bandra,PM2.5,14,µg/m³,100,0.3,WHO 24 hr 15
+c07,C07 · Bandra,PM10,25,µg/m³,100,0.2,WHO 24 hr 45
+c07,C07 · Bandra,CO₂,470,ppm,100,0.3,"ASHRAE alert 1,000"
+c07,C07 · Bandra,Temp,29.9,°C,100,0.1,Comfort 23–30
+c07,C07 · Bandra,RH,82,%,52,0.1,Comfort 40–70
+c08,C08 · Maratha Mandir,PM2.5,13.7,µg/m³,100,0.3,WHO 24 hr 15
+c08,C08 · Maratha Mandir,PM10,27,µg/m³,100,0.2,WHO 24 hr 45
+c08,C08 · Maratha Mandir,CO₂,486,ppm,100,0.3,"ASHRAE alert 1,000"
+c08,C08 · Maratha Mandir,Temp,30.8,°C,93,0.1,Comfort 23–30
+c08,C08 · Maratha Mandir,RH,77,%,72,0.1,Comfort 40–70
+c09,C09,PM2.5,14.5,µg/m³,100,0.3,WHO 24 hr 15
+c09,C09,PM10,24,µg/m³,100,0.2,WHO 24 hr 45
+c09,C09,CO₂,478,ppm,100,0.3,"ASHRAE alert 1,000"
+c09,C09,Temp,30.3,°C,98,0.1,Comfort 23–30
+c09,C09,RH,79,%,64,0.1,Comfort 40–70
+c10,C10 · Vatsalya,PM2.5,14.6,µg/m³,100,0.3,WHO 24 hr 15
+c10,C10 · Vatsalya,PM10,25,µg/m³,100,0.2,WHO 24 hr 45
+c10,C10 · Vatsalya,CO₂,476,ppm,100,0.3,"ASHRAE alert 1,000"
+c10,C10 · Vatsalya,Temp,31.1,°C,91,0.1,Comfort 23–30
+c10,C10 · Vatsalya,RH,76,%,76,0.1,Comfort 40–70
