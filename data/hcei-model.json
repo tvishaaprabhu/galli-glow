@@ -1,0 +1,161 @@
+{
+  "name": "Healthy Classroom Environmental Index (HCEI)",
+  "description": "Five parameters scored 0–100 by piecewise-linear interpolation against published guidance, then combined on fixed weights. One score per classroom.",
+  "weights": {
+    "pm25": 0.3,
+    "co2": 0.3,
+    "pm10": 0.2,
+    "temp": 0.1,
+    "rh": 0.1
+  },
+  "ratings": {
+    "Healthy": "80–100",
+    "Moderate": "50–79",
+    "Poor": "0–49"
+  },
+  "breakpoints_note": "Each pair is [measured_value, sub_score]. temp/rh are two-sided: Hi applies above the comfort band, Lo below it.",
+  "breakpoints": {
+    "pm25": [
+      [
+        0,
+        100
+      ],
+      [
+        15,
+        80
+      ],
+      [
+        35,
+        55
+      ],
+      [
+        60,
+        35
+      ],
+      [
+        120,
+        10
+      ],
+      [
+        250,
+        0
+      ]
+    ],
+    "pm10": [
+      [
+        0,
+        100
+      ],
+      [
+        45,
+        80
+      ],
+      [
+        80,
+        55
+      ],
+      [
+        120,
+        35
+      ],
+      [
+        250,
+        10
+      ],
+      [
+        400,
+        0
+      ]
+    ],
+    "co2": [
+      [
+        400,
+        100
+      ],
+      [
+        800,
+        85
+      ],
+      [
+        1000,
+        70
+      ],
+      [
+        1500,
+        40
+      ],
+      [
+        2500,
+        10
+      ],
+      [
+        3500,
+        0
+      ]
+    ],
+    "tempHi": [
+      [
+        30,
+        100
+      ],
+      [
+        33,
+        80
+      ],
+      [
+        36,
+        50
+      ],
+      [
+        42,
+        0
+      ]
+    ],
+    "tempLo": [
+      [
+        23,
+        100
+      ],
+      [
+        18,
+        55
+      ],
+      [
+        12,
+        0
+      ]
+    ],
+    "rhHi": [
+      [
+        70,
+        100
+      ],
+      [
+        80,
+        78
+      ],
+      [
+        88,
+        50
+      ],
+      [
+        100,
+        0
+      ]
+    ],
+    "rhLo": [
+      [
+        40,
+        100
+      ],
+      [
+        25,
+        60
+      ],
+      [
+        8,
+        0
+      ]
+    ]
+  }
+}

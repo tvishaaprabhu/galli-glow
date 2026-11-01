@@ -1,0 +1,3 @@
+﻿parameter,unit,published_guideline,guideline_source,measured_low,measured_high,result
+PM2.5,µg/m³,15,WHO 24 hr guideline,11,16,Upper end sits just over the WHO guideline
+CO₂,ppm,1000,ASHRAE 62.1 / BPS alert,440,500,Less than half the alert threshold
