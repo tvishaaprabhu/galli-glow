@@ -3,7 +3,8 @@
 Measuring indoor air quality in Mumbai's underserved classrooms, and handing the children
 the tools to change it.
 
-**Tvishaa Prabhu** · Mumbai, India · [galliglow.com](https://www.galliglow.com)
+**Tvishaa Prabhu** · Grade 11, IB Diploma Programme, Dhirubhai Ambani International School, Mumbai
+[galliglow.com](https://www.galliglow.com) · tvishaaprabhu@gmail.com
 
 🔗 **[tvishaaprabhu.github.io/galli-glow](https://tvishaaprabhu.github.io/galli-glow/)**
 
@@ -20,6 +21,12 @@ it reproduces daily indoor PM2.5 with **R² between 0.62 and 0.76 and RMSE of 1.
 
 The five parameters combine into a **Healthy Classroom Environmental Index**, which can be
 generated for schools carrying no instruments at all.
+
+## The paper
+
+*Machine Learning Prediction of Classroom Air Quality in Underserved Schools: A
+Satellite-Informed Framework and Healthy Classroom Environmental Index (HCEI) in Mumbai,
+India.* Tvishaa Prabhu. Submitted to IJSDR.
 
 ## The site
 

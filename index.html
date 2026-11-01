@@ -817,6 +817,11 @@ table.data tbody tr:hover{ background:rgba(242,234,218,.05); }
 .creds li{ padding:14px 0; display:flex; gap:var(--s5); align-items:baseline; font-size:15px; border-bottom:1px solid var(--hair); }
 .creds li b{ font-family:var(--f-mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); min-width:104px; flex:none; font-weight:400; }
 
+.paper{ border-top:2px solid var(--teal); padding-top:var(--s5); margin-top:clamp(40px,5vw,64px); }
+.paper__l{ font-family:var(--f-mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-soft); margin:0 0 var(--s3); }
+.paper__t{ font-family:var(--f-display); font-weight:400; font-size:clamp(20px,2.4vw,27px); line-height:1.22; letter-spacing:-.018em; margin:0; max-width:34ch; }
+.paper__a{ font-family:var(--f-mono); font-size:11px; letter-spacing:.05em; color:var(--ink-soft); margin:var(--s3) 0 0; }
+.paper__d{ font-size:15px; line-height:1.65; color:var(--ink-soft); margin:var(--s3) 0 0; max-width:62ch; }
 .quotes{ display:grid; grid-template-columns:1fr 1fr; gap:var(--s6); margin-top:clamp(48px,6vw,80px); }
 @media (max-width:860px){ .quotes{ grid-template-columns:1fr; } }
 blockquote.q{
@@ -1468,7 +1473,7 @@ blockquote.q cite{
         <p style="font-size:19px;line-height:1.55;font-weight:500">
           Tvishaa founded Galli Glow in 2025 to close the infrastructure gap in Mumbai's underserved schools — first
           with solar installations and renewable-energy workshops, then with the thing nobody was measuring at all.
-          She is a student at Dhirubhai Ambani International School, on the robotics team, and has asthma.
+          She is in Grade 11 of the IB Diploma Programme at Dhirubhai Ambani International School, on the robotics team, and has asthma.
           That last fact is why she noticed the classroom.
         </p>
         <p>
@@ -1484,13 +1489,20 @@ blockquote.q cite{
         </p>
 
         <ul class="creds">
-          <li><b>School</b> Dhirubhai Ambani International School, Mumbai</li>
+          <li><b>School</b> Grade 11, IB Diploma Programme · Dhirubhai Ambani International School, Mumbai</li>
           <li><b>Founded</b> Galli Glow, 2025 — solar, then indoor air quality</li>
           <li><b>Study</b> Beyond the Glow: AI for Classroom Air — predicting classroom air across ten Mumbai classrooms</li>
           <li><b>Target</b> IRIS National Fair 2026–27, Environmental Engineering</li>
           <li><b>Also</b> Robotics team · aerialist, Fly High · theatre, NCPA</li>
         </ul>
       </div>
+    </div>
+
+    <div class="paper rv">
+      <p class="paper__l">The paper</p>
+      <h3 class="paper__t">Machine Learning Prediction of Classroom Air Quality in Underserved Schools: A Satellite-Informed Framework and Healthy Classroom Environmental Index (HCEI) in Mumbai, India</h3>
+      <p class="paper__a">Tvishaa Prabhu · Dhirubhai Ambani International School, Mumbai · submitted to IJSDR</p>
+      <p class="paper__d">Ten pilot schools, hourly measurement from 15 June to 30 August 2026, gradient-boosted prediction from satellite and reanalysis predictors, validated leave-one-classroom-out and forward in time. R² 0.62–0.76, RMSE 1.1–1.5 µg/m³.</p>
     </div>
 
     <div class="quotes">
@@ -1571,6 +1583,7 @@ blockquote.q cite{
         <h3>Contact</h3>
         <ul>
           <li><a href="https://www.galliglow.com" target="_blank" rel="noopener noreferrer">galliglow.com ↗</a></li>
+          <li><a href="mailto:tvishaaprabhu@gmail.com">tvishaaprabhu@gmail.com</a></li>
           <li>Mumbai, India</li>
         </ul>
         <h3 style="margin-top:var(--s5)">Partners</h3>
