@@ -10,7 +10,7 @@ the tools to change it.
 
 ## What this is
 
-Ten pilot classrooms across twenty kilometres of Mumbai — from the southern island districts
+Ten pilot schools across twenty kilometers of Mumbai — from the southern island districts
 through Bandra and Worli to Chembur — logged hourly from 15 June to 30 August 2026: PM2.5,
 PM10, CO₂, temperature and relative humidity.
 

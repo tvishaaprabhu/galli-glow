@@ -7,7 +7,7 @@
 <meta name="description" content="Galli Glow measures indoor air quality in Mumbai's underserved classrooms — PM2.5, CO₂, temperature and humidity — and hands children low-cost ways to change it. Founded by Tvishaa Prabhu.">
 <meta name="theme-color" content="#0F3D3E">
 <meta property="og:title" content="Galli Glow — The Air They Breathe">
-<meta property="og:description" content="Sensor-based indoor air quality measurement, an AI retrofit engine, and a child-led clean-air programme in Mumbai's underserved schools.">
+<meta property="og:description" content="Sensor-based indoor air quality measurement, an AI retrofit engine, and a child-led clean-air program in Mumbai's underserved schools.">
 <meta property="og:type" content="website">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -958,9 +958,9 @@ blockquote.q cite{
     </div>
 
       <p class="hcei-line rvl" style="--rv-d:220ms" aria-hidden="true">
-        <span class="hcei-line__l" id="heroHceiLab">HCEI · worst room</span>
-        <span class="hcei-line__v" id="heroHcei">—</span>
-        <span class="hcei-line__b" id="heroHceiState">—</span>
+        <span class="hcei-line__l" id="heroHceiLab">HCEI · lowest station, C05</span>
+        <span class="hcei-line__v" id="heroHcei">94</span>
+        <span class="hcei-line__b" id="heroHceiState" style="color:#0D5C36">Healthy</span>
       </p>
     </div>
   </div>
@@ -982,7 +982,7 @@ blockquote.q cite{
       </div>
       <div class="pullnum rv" style="--rv-d:120ms">
         <b>10</b>
-        <span>pilot stations spread across twenty kilometres of Mumbai, from the southern island districts through Bandra and Worli to Chembur — chosen so the model is tested across genuinely different urban settings, not one neighbourhood.</span>
+        <span>pilot stations spread across twenty kilometers of Mumbai, from the southern island districts through Bandra and Worli to Chembur — chosen so the model is tested across genuinely different urban settings, not one neighbourhood.</span>
         <small>15 June – 30 August 2026 · hourly · 18.97–19.14°N, 72.82–72.90°E</small>
       </div>
     </div>
@@ -990,7 +990,7 @@ blockquote.q cite{
     <div class="four four--5">
       <div class="four__c">
         <span class="four__n">PM2.5</span><span class="four__u">micrograms per m³</span>
-        <p class="four__d">Particles small enough to cross from lung into blood. Here they come from traffic, construction and <b>chalk dust — which alone can raise a poorly ventilated classroom by 400%</b>.</p>
+        <p class="four__d">Particles small enough to cross from lung into blood. Here they come from traffic, construction and <b>chalk dust, which alone can raise a poorly ventilated classroom by almost 400%</b> <span style="font-size:.85em;color:var(--ink-soft)">(Ravindra et al., PMC11483887)</span>.</p>
       </div>
       <div class="four__c">
         <span class="four__n">CO₂</span><span class="four__u">parts per million</span>
@@ -1059,7 +1059,7 @@ blockquote.q cite{
       <article class="step">
         <span class="step__n">02</span>
         <h3 class="step__t">Fix what you can see</h3>
-        <p class="step__b">First came the things you can point at: a Galli-Map audit of the school in June 2026, LightLines solar in July, and the Shwas fundraiser that paid for it. Light and power before air — because those were the problems anyone could already name.</p>
+        <p class="step__b">First came the things you can point at. A GPS-tagged Galli-Map audit ranked every classroom by need in June 2026. In July, solar panels donated through an internship at Vivid Green became <b>16 lighting and fan units</b> across BPES and Vatsalya, with volunteers, teachers and students trained to maintain them. The Shwas fundraiser then raised <b>₹120,000 from 20 donors</b> for the sensors.</p>
         <p class="step__q">The air was the part nobody had measured.</p>
       </article>
       <article class="step">
@@ -1147,11 +1147,11 @@ blockquote.q cite{
           <div class="readout" role="status" aria-live="polite">
             <div style="grid-column:1/-1;border-right:0">
               <small>HCEI</small>
-              <b id="hScore">—</b>
-              <span class="st" id="hScoreS">—</span>
+              <b id="hScore" class="s-good">96</b>
+              <span class="st s-good" id="hScoreS">Healthy</span>
             </div>
             <div class="eeg">
-              <b style="font-size:16px;font-family:var(--f-body);font-weight:600" id="hWeak">—</b>
+              <b style="font-size:16px;font-family:var(--f-body);font-weight:600" id="hWeak">Humidity — scoring 75 of 100</b>
               <small>The weakest parameter is what the decision engine acts on — one bad reading is enough to pull the whole index down.</small>
             </div>
           </div>
@@ -1201,8 +1201,19 @@ blockquote.q cite{
     <div class="dash rv">
       <!-- LEFT: sites + map -->
       <div class="pane">
-        <div class="pane__h">Monitored rooms <span id="asOf">—</span></div>
-        <ul class="sitelist" id="siteList"></ul>
+        <div class="pane__h">Monitored rooms <span id="asOf">15 June – 30 August 2026</span></div>
+        <ul class="sitelist" id="siteList"><noscript>
+          <li>C01 · Healthy, HCEI 96 · R² 0.71</li>
+          <li>C02 · Healthy, HCEI 96 · R² 0.69</li>
+          <li>C03 Saboo Siddiqui School · Healthy, HCEI 94 · R² 0.76</li>
+          <li>C04 Saboo Siddiqui Junior College · Healthy, HCEI 95 · R² 0.75</li>
+          <li>C05 Mahatma Gandhi School · Healthy, HCEI 94 · R² 0.76</li>
+          <li>C06 · Healthy, HCEI 96 · R² 0.68</li>
+          <li>C07 Bandra · Healthy, HCEI 95 · R² 0.64</li>
+          <li>C08 Maratha Mandir · Healthy, HCEI 97 · R² 0.62</li>
+          <li>C09 · Healthy, HCEI 96 · R² 0.70</li>
+          <li>C10 Vatsalya · Healthy, HCEI 97 · R² 0.62</li>
+        </noscript></ul>
 
         <div class="pane__h" style="margin-top:var(--s6)">Schools in the study <span>Mumbai</span></div>
         <ul class="schools">
@@ -1220,7 +1231,7 @@ blockquote.q cite{
 
       <!-- RIGHT: readings -->
       <div class="pane">
-        <div class="pane__h"><b id="roomName" style="font-weight:600">—</b><span id="roomMeta">—</span></div>
+        <div class="pane__h"><b id="roomName" style="font-weight:600">C01</b><span id="roomMeta">Healthy · R² 0.71</span></div>
 
         <div class="readgrid">
           <div class="gauge">
@@ -1228,23 +1239,29 @@ blockquote.q cite{
               <title id="gaugeTitle">HCEI score dial</title>
               <path d="M22,110 A78,78 0 0 1 178,110" fill="none" stroke="#EFEADD" stroke-opacity=".18" stroke-width="14"/>
               <path id="gaugeArc" d="M22,110 A78,78 0 0 1 178,110" fill="none" stroke="#F0A202" stroke-width="14"
-                    stroke-dasharray="0 245" stroke-linecap="butt" style="transition:stroke-dasharray 700ms cubic-bezier(.16,.84,.44,1), stroke 400ms"/>
+                    stroke-dasharray="235.2 245" stroke-linecap="butt" style="transition:stroke-dasharray 700ms cubic-bezier(.16,.84,.44,1), stroke 400ms"/>
               <g stroke="#08191A" stroke-width="2">
                 <line x1="22" y1="110" x2="36" y2="110" transform="rotate(72 100 110)"/>
                 <line x1="22" y1="110" x2="36" y2="110" transform="rotate(144 100 110)"/>
               </g>
-              <text class="gauge__v" id="gaugeVal" x="100" y="104" text-anchor="middle">—</text>
+              <text class="gauge__v" id="gaugeVal" x="100" y="104" text-anchor="middle" fill="#4FE0A4">96</text>
               <text class="gauge__u" x="100" y="126" text-anchor="middle">HCEI · INDIA SCALE</text>
             </svg>
-            <span class="gauge__state" id="gaugeState">—</span>
-            <p class="gauge__sub" id="gaugeSub">—</p>
+            <span class="gauge__state" id="gaugeState" style="color:#4FE0A4">Healthy</span>
+            <p class="gauge__sub" id="gaugeSub">Weakest parameter: <b style="color:var(--bone)">RH</b><br>scoring 75 of 100</p>
           </div>
 
-          <div class="tiles" id="tiles"></div>
+          <div class="tiles" id="tiles"><noscript>
+            <div class="tile"><div class="tile__h"><span class="tile__n">PM2.5</span><span class="tile__s" style="color:#4FE0A4">Healthy</span></div><div class="tile__v">13.4<i>µg/m³</i></div><p class="tile__t">WHO 24 hr 15 · weight 30% · scores <b>100</b></p></div>
+            <div class="tile"><div class="tile__h"><span class="tile__n">CO₂</span><span class="tile__s" style="color:#4FE0A4">Healthy</span></div><div class="tile__v">468<i>ppm</i></div><p class="tile__t">ASHRAE alert 1,000 · weight 30% · scores <b>100</b></p></div>
+            <div class="tile"><div class="tile__h"><span class="tile__n">PM10</span><span class="tile__s" style="color:#4FE0A4">Healthy</span></div><div class="tile__v">24<i>µg/m³</i></div><p class="tile__t">WHO 24 hr 45 · weight 20% · scores <b>100</b></p></div>
+            <div class="tile"><div class="tile__h"><span class="tile__n">Temp</span><span class="tile__s" style="color:#4FE0A4">Healthy</span></div><div class="tile__v">29.6<i>°C</i></div><p class="tile__t">Comfort 23–30 · weight 10% · scores <b>100</b></p></div>
+            <div class="tile"><div class="tile__h"><span class="tile__n">RH</span><span class="tile__s" style="color:#F5C93F">Moderate</span></div><div class="tile__v">82<i>%</i></div><p class="tile__t">Comfort 40–70 · weight 10% · scores <b>52</b></p></div>
+          </noscript></div>
         </div>
 
         <div class="trend">
-          <div class="pane__h" style="margin-bottom:var(--s3)">HCEI across the campaign <span id="trendRange">—</span></div>
+          <div class="pane__h" style="margin-bottom:var(--s3)">HCEI across the campaign <span id="trendRange">18 Jun – 30 Aug</span></div>
           <svg id="trendSvg" viewBox="0 0 640 230" role="img" aria-labelledby="trendTitle">
             <title id="trendTitle">HCEI across the monitoring period for the selected classroom</title>
           </svg>
@@ -1274,8 +1291,8 @@ blockquote.q cite{
     <div style="margin-top:var(--s7)" class="rv">
       <div class="aihead">
         <span class="aihead__l">Decision engine · Level 1</span>
-        <span class="aihead__d" id="driverName">—</span>
-        <span class="aihead__w" id="driverWhy">—</span>
+        <span class="aihead__d" id="driverName">Humidity is the weak point</span>
+        <span class="aihead__w" id="driverWhy">Humidity is the weakest parameter at 79 %RH, scoring 75 of 100. With no dehumidification, indoor RH mirrors outdoor RH modulated only by ventilation rate.</span>
       </div>
       <ul class="recs" id="recs"></ul>
       <p style="font-family:var(--f-mono);font-size:10.5px;letter-spacing:.05em;color:var(--bone-soft);margin-top:var(--s4);line-height:1.7;max-width:none">
@@ -1317,7 +1334,7 @@ blockquote.q cite{
       </div>
     </div>
 
-    <p class="rcount" id="rCount">—</p>
+    <p class="rcount" id="rCount">Showing 12 of 34 measures · 11 cost nothing at all</p>
     <div class="rgrid" id="rGrid"></div>
     <div style="margin-top:var(--s5)"><button class="btn btn--ghost" id="rMore" type="button" aria-expanded="false" aria-controls="rGrid">Show every measure</button></div>
   </div>
@@ -1328,57 +1345,41 @@ blockquote.q cite{
   <div class="wrap">
     <div class="sec-head rv">
       <p class="sec-index">06 — Where</p>
-      <h2 class="h2">Ten classrooms, five schools</h2>
-      <p class="lede">Ten classrooms across five Mumbai schools and care settings, logged through the 2026 monsoon with 230 students between them. Spreading the rooms across buildings is deliberate: it is the only way to test whether the model generalises to a classroom it has never seen.</p>
+      <h2 class="h2">Ten pilot schools across Mumbai</h2>
+      <p class="lede">Ten schools, most of them serving communities with limited resources, deliberately spread across twenty kilometers of the city — from the southern island districts through Bandra and Worli to Chembur. Testing the model across genuinely different surroundings is the only way to know it generalizes.</p>
     </div>
 
     <div class="cards cards--3">
       <article class="card rv">
-        <span class="card__tag">Educational tier</span>
-        <div class="sitecard">
-          <div class="sitecard__k"><span>BPES</span></div>
-          <div>
-            <h3 class="h4">Bombay Presidency Education Society</h3>
-            <p style="margin-top:6px">Marathi-medium secondary school founded in 1954, serving students from underserved communities in Bandra. Two classrooms sit in different intervention arms — same building, same outdoor air, same teachers, so only the intervention differs.</p>
-          </div>
-        </div>
+        <span class="card__tag">The measurement campaign</span>
+        <h3 class="h4">Ten stations, C01–C10</h3>
+        <p>Named in the paper: Saboo Siddiqui School and Saboo Siddiqui Junior College — co-located, sharing one satellite pixel and kept as separate rooms — along with Mahatma Gandhi School, Maratha Mandir, Bandra and Vatsalya. Hourly logging from 15 June to 30 August 2026.</p>
         <dl style="margin-top:auto;padding-top:var(--s3);border-top:var(--rule-hair)">
-          <dt>Where</dt><dd>Bazar Road, Bandra West</dd>
-          <dt>Rooms</dt><dd>2 monitored</dd>
-          <dt>Arms</dt><dd>A — retrofits · B — child-led</dd>
-          <dt>Consent</dt><dd>Letter of support on file</dd>
+          <dt>Spread</dt><dd>18.97–19.14°N, 72.82–72.90°E</dd>
+          <dt>Best fit</dt><dd>R² 0.76 — Saboo Siddiqui, Mahatma Gandhi</dd>
+          <dt>Hardest</dt><dd>R² 0.62 — Vatsalya, Maratha Mandir</dd>
         </dl>
       </article>
 
       <article class="card rv" style="--rv-d:80ms">
-        <span class="card__tag">Residential care</span>
-        <div class="sitecard">
-          <div class="sitecard__k"><span>VF</span></div>
-          <div>
-            <h3 class="h4">Vatsalya Foundation</h3>
-            <p style="margin-top:6px">Works with children in vulnerable communities, providing nourishment, holistic education and access to basic rights. Exposure here is residential and continuous — 24 hours, with no school-and-home split to confound the readings.</p>
-          </div>
-        </div>
+        <span class="card__tag">Where it started</span>
+        <h3 class="h4">Bombay Presidency Education Society</h3>
+        <p>Marathi-medium school founded in 1954, serving underserved communities in Bandra. Tvishaa taught spoken English here, ran the Galli-Map audit across its twelve classrooms, and installed the first solar lighting and fans before any sensor went in.</p>
         <dl style="margin-top:auto;padding-top:var(--s3);border-top:var(--rule-hair)">
-          <dt>Where</dt><dd>Anand Niketan, Mahalaxmi</dd>
-          <dt>Rooms</dt><dd>Common + sleeping area</dd>
-          <dt>Arm</dt><dd>C — combined</dd>
-          <dt>Consent</dt><dd>Letter of support on file</dd>
+          <dt>Where</dt><dd>Bazar Road, Bandra West</dd>
+          <dt>Audited</dt><dd>12 classrooms, two floors</dd>
+          <dt>Also</dt><dd>Clean Air Missions run here</dd>
         </dl>
       </article>
 
       <article class="card rv" style="--rv-d:160ms">
-        <span class="card__tag card__tag--open">Three more schools</span>
-        <div class="sitecard">
-          <div>
-            <h3 class="h4">Saboo Siddiqui, Mahatma Gandhi, Maratha Mandir</h3>
-            <p style="margin-top:6px">The remaining classrooms sit across three further Mumbai schools. Spreading ten rooms over five buildings is what makes the validation meaningful — the model is asked about a classroom in a building it was never trained on.</p>
-          </div>
-        </div>
+        <span class="card__tag">The NGO</span>
+        <h3 class="h4">Vatsalya Foundation</h3>
+        <p>A Mumbai children's home Tvishaa has been part of since she was young — first celebrating birthdays there, later teaching English. Vatsalya opened the door to BPES, supplied the volunteers trained to maintain the solar units, and carries one of the ten monitoring stations.</p>
         <dl style="margin-top:auto;padding-top:var(--s3);border-top:var(--rule-hair)">
-          <dt>Where</dt><dd>Mumbai</dd>
-          <dt>Rooms</dt><dd>Part of the ten</dd>
-          <dt>Role</dt><dd>Baseline and validation</dd>
+          <dt>Role</dt><dd>Partner, volunteers, station C10</dd>
+          <dt>Solar</dt><dd>Part of the 16-unit drive</dd>
+          <dt>R²</dt><dd>0.62 — one of the noisiest records</dd>
         </dl>
       </article>
     </div>
@@ -1483,7 +1484,7 @@ blockquote.q cite{
           scrutiny than a larger one that doesn't.
         </p>
         <p>
-          Outside the lab she is a trained aerialist with Fly High and a theatre practitioner who has performed at the
+          Outside the lab she is a trained aerialist with Fly High and a theater practitioner who has performed at the
           NCPA — which is less of a detour than it sounds. The whole Step 2 intervention rests on whether four invisible
           gases can be made into characters a six-year-old will argue with.
         </p>
@@ -1493,7 +1494,7 @@ blockquote.q cite{
           <li><b>Founded</b> Galli Glow, 2025 — solar, then indoor air quality</li>
           <li><b>Study</b> Beyond the Glow: AI for Classroom Air — predicting classroom air across ten Mumbai classrooms</li>
           <li><b>Target</b> IRIS National Fair 2026–27, Environmental Engineering</li>
-          <li><b>Also</b> Robotics team · aerialist, Fly High · theatre, NCPA</li>
+          <li><b>Also</b> Robotics team · aerialist, Fly High · theater, NCPA</li>
         </ul>
       </div>
     </div>
@@ -1526,34 +1527,34 @@ blockquote.q cite{
 <section class="band" id="roadmap">
   <div class="wrap">
     <div class="sec-head rv">
-      <p class="sec-index">09 — The method</p>
-      <h2 class="h2">One study, two steps, ten phases</h2>
-      <p class="lede">Step 1 asks whether bad air keeps Mumbai's children out of school. Step 2 asks whether anything can be done about it cheaply enough to matter. Same classrooms, same sensors, same dataset — the answer to the first becomes the baseline for the second.</p>
+      <p class="sec-index">09 — What was done</p>
+      <h2 class="h2">From a dim classroom to a validated model</h2>
+      <p class="lede">Light and fans first, because those were the problems anyone could name. The air was the part nobody had measured — and measuring every room was never going to be affordable, which is what made a model the point rather than a flourish.</p>
     </div>
 
     <div class="phases rv">
-      <div class="phase"><span class="phase__n">0</span><span class="phase__t">Foundation, consent &amp; literature<small>Written consent from all three sites · academic mentor · 17-source literature review</small></span><span class="phase__w">Weeks 1–2</span><span class="phase__st">Setup</span></div>
-      <div class="phase"><span class="phase__n">1</span><span class="phase__t">Sensor setup &amp; calibration<small>One low-cost sensor per classroom · placement recorded · calibration deferred</small></span><span class="phase__w">Weeks 3–4</span><span class="phase__st">Setup</span></div>
-      <div class="phase"><span class="phase__n">2</span><span class="phase__t">Baseline data collection<small>15 June – 30 August 2026 · ten stations · hourly, cleaned from irregular logs</small></span><span class="phase__w">Weeks 5–12</span><span class="phase__st">Step 1</span></div>
-      <div class="phase"><span class="phase__n">3</span><span class="phase__t">HCEI formula &amp; baseline analysis<small>Five-parameter index · continuous scoring against published guidance</small></span><span class="phase__w">Weeks 13–14</span><span class="phase__st">Step 1</span></div>
-      <div class="phase"><span class="phase__n">4</span><span class="phase__t">AI decision engine<small>XGBoost · CAMS, MAIAC, Sentinel-5P, ERA5-Land, urban form · SHAP attribution</small></span><span class="phase__w">Weeks 13–14</span><span class="phase__st st--two">Step 2</span></div>
-      <div class="phase"><span class="phase__n">5</span><span class="phase__t">Dashboard build<small>Five panels · printable weekly report card for schools without a screen</small></span><span class="phase__w">Weeks 13–14</span><span class="phase__st st--two">Step 2</span></div>
-      <div class="phase"><span class="phase__n">6</span><span class="phase__t">Intervention deployment<small>Retrofits installed · animations screened · pledge cards · dashboard live in the room</small></span><span class="phase__w">Weeks 15–16</span><span class="phase__st st--two">Step 2</span></div>
-      <div class="phase"><span class="phase__n">7</span><span class="phase__t">Post-intervention collection<small>4 weeks of sensor data · implementation log · weekly behaviour compliance log</small></span><span class="phase__w">Weeks 17–20</span><span class="phase__st st--two">Step 2</span></div>
-      <div class="phase"><span class="phase__n">8</span><span class="phase__t">Post-intervention analysis<small>Leave-one-classroom-out and temporal holdout · R² 0.62–0.76, RMSE 1.1–1.5 µg/m³</small></span><span class="phase__w">Weeks 21–22</span><span class="phase__st st--two">Step 2</span></div>
-      <div class="phase"><span class="phase__n">9</span><span class="phase__t">Write-up, review &amp; submission<small>Research paper · IRIS package · Zenodo DOI before the Columbia deadline</small></span><span class="phase__w">Weeks 23–25</span><span class="phase__st st--pub">Publish</span></div>
+      <div class="phase"><span class="phase__n">Dec 2025</span><span class="phase__t">Galli-Glow founded<small>After teaching English at BPES and seeing dim, hot, dusty classrooms</small></span><span class="phase__w"></span><span class="phase__st">Done</span></div>
+      <div class="phase"><span class="phase__n">Jun 2026</span><span class="phase__t">Galli-Map classroom audit<small>GPS-tagged survey of 12 BPES classrooms across two floors, plus Vatsalya — ranked by need</small></span><span class="phase__w"></span><span class="phase__st">Done</span></div>
+      <div class="phase"><span class="phase__n">Jul 2026</span><span class="phase__t">LightLines solar drive<small>16 solar lighting and fan units installed, panels donated via an internship at Vivid Green; volunteers, teachers and students trained to maintain them</small></span><span class="phase__w"></span><span class="phase__st">Done</span></div>
+      <div class="phase"><span class="phase__n">Jul 2026</span><span class="phase__t">Shwas fundraiser<small>₹120,000 raised from 20 donors to pay for the sensor network</small></span><span class="phase__w"></span><span class="phase__st">Done</span></div>
+      <div class="phase"><span class="phase__n">15 Jun – 30 Aug 2026</span><span class="phase__t">Monsoon measurement campaign<small>Ten stations logging PM2.5, PM10, CO₂, temperature and humidity about once an hour</small></span><span class="phase__w"></span><span class="phase__st">Done</span></div>
+      <div class="phase"><span class="phase__n">2026</span><span class="phase__t">Model and validation<small>XGBoost on CAMS, MAIAC, Sentinel-5P, ERA5-Land and urban form; leave-one-classroom-out and temporal holdout; SHAP attribution</small></span><span class="phase__w"></span><span class="phase__st">Done</span></div>
+      <div class="phase"><span class="phase__n">2026</span><span class="phase__t">HCEI<small>Five parameters weighted into one 0–100 score, generable for schools with no sensors at all</small></span><span class="phase__w"></span><span class="phase__st">Done</span></div>
+      <div class="phase"><span class="phase__n">2026</span><span class="phase__t">Paper<small>Submitted to IJSDR — R² 0.62–0.76, RMSE 1.1–1.5 µg/m³, all ten stations Healthy through the monsoon</small></span><span class="phase__w"></span><span class="phase__st">Done</span></div>
+      <div class="phase"><span class="phase__n">Ongoing</span><span class="phase__t">Clean Air Missions<small>Co-creating a game with BPES students that turns the four parameters into characters, leading into low-cost fixes they test in their own classrooms</small></span><span class="phase__w"></span><span class="phase__st st--two">Running</span></div>
+      <div class="phase"><span class="phase__n">Next</span><span class="phase__t">Post-monsoon campaign<small>The monsoon is the cleanest end of the year. Running the same pipeline on winter inputs is the direct next step</small></span><span class="phase__w"></span><span class="phase__st st--pub">Next</span></div>
     </div>
 
     <div class="cards cards--2" style="margin-top:var(--s7)">
       <article class="card card--raise rv">
-        <span class="card__tag card__tag--rust">Step 1 — the foundation</span>
-        <h3 class="h4">Does bad air keep children at home?</h3>
-        <p>Correlate each day's HCEI against attendance, test whether a bad Tuesday shows up in Wednesday and Thursday's registers, and compare the slope to Harvard's 1.58% per microgram. Because the vulnerability tier differs across the three sites, it also tests whether the frailest children pay the steepest price. A complete, publishable finding in its own right.</p>
+        <span class="card__tag card__tag--rust">What it establishes</span>
+        <h3 class="h4">A classroom can be read from orbit</h3>
+        <p>Trained on nine schools and asked about the tenth, the model reproduces daily indoor PM2.5 with R² between 0.62 and 0.76 and RMSE of 1.1–1.5 µg/m³ — at every site, across very different parts of the city. Feature attribution puts satellite pollution layers near the top and occupancy near the bottom, confirming the outdoor-to-indoor link rather than assuming it.</p>
       </article>
       <article class="card card--raise rv" style="--rv-d:80ms">
-        <span class="card__tag card__tag--rust">Step 2 — the point of it</span>
-        <h3 class="h4">Can anything close the gap?</h3>
-        <p>Three arms: engineer the room, train the children, or both. Two of them run in neighbouring classrooms of the same school — same building, same outdoor air, same teachers — so nothing but the intervention differs. The question underneath is the one a headmaster actually has to answer: which rupee buys more clean air?</p>
+        <span class="card__tag card__tag--rust">What it does not</span>
+        <h3 class="h4">One season is not a year</h3>
+        <p>Every station rated Healthy, and that is a real result rather than a null one — the index reflects genuinely good conditions instead of defaulting to alarm. But the campaign sat entirely inside the monsoon, when rain scavenges particulates from the city's air. Winter inputs would be expected to push several classrooms into the Moderate or High-risk tiers.</p>
       </article>
     </div>
   </div>
@@ -1590,7 +1591,7 @@ blockquote.q cite{
         <ul>
           <li>Bombay Presidency Education Society</li>
           <li>Vatsalya Foundation</li>
-          <li>Paediatric cancer family housing</li>
+          <li>Mahatma Gandhi School · Maratha Mandir</li>
         </ul>
       </div>
     </div>
