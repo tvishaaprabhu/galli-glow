@@ -169,6 +169,7 @@ section{ position:relative; }
   position:relative; overflow:hidden;
   background:#98A9EE;
   isolation:isolate;
+  contain:paint;
 }
 .riso img{
   width:100%; height:100%; object-fit:cover; display:block;
@@ -181,12 +182,12 @@ section{ position:relative; }
 /* ---------- nav ---------- */
 .nav{
   position:sticky; top:0; z-index:var(--z-nav);
-  background:rgba(245,201,63,.92);
-  -webkit-backdrop-filter:saturate(150%) blur(8px); backdrop-filter:saturate(150%) blur(8px);
+  background:var(--paper);
   border-bottom:1px solid var(--hair);
 }
 .nav__in{ display:flex; align-items:center; gap:var(--s5); height:74px; }
-.brand{ display:flex; align-items:baseline; gap:10px; text-decoration:none; margin-right:auto; }
+.brand{ display:flex; align-items:baseline; gap:10px; text-decoration:none; margin-right:auto;
+        min-height:44px; align-content:center; flex-wrap:wrap; }
 .brand__mark{
   font-family:var(--f-display); font-weight:400; font-size:27px;
   letter-spacing:-.02em; line-height:1; color:var(--teal);
@@ -257,6 +258,16 @@ section{ position:relative; }
 .rvl{ animation:riseIn .7s var(--ease-out) both; animation-delay:var(--rv-d,0ms); }
 @keyframes riseIn{ from{ opacity:0; transform:translate3d(0,14px,0); } to{ opacity:1; transform:none; } }
 @media (prefers-reduced-motion: reduce){ .rvl{ animation:none; } }
+
+/* Phones: no entrance motion. Animating transforms over blended images
+   forces a full repaint of every photograph on each frame, which is what
+   made scrolling stutter. Content is simply present instead. */
+@media (max-width:900px){
+  .rv, .rvl{ opacity:1 !important; transform:none !important;
+             animation:none !important; transition:none !important; }
+  .gap__fill{ transition:none !important; }
+  .hcei-chip{ animation:none !important; }
+}
 
 /* ============================================================
    HERO
@@ -533,16 +544,17 @@ section{ position:relative; }
 .slider__lab{ font-family:var(--f-mono); font-size:10.5px; font-weight:400; letter-spacing:.11em; text-transform:uppercase; color:var(--ink-soft); }
 .slider__val{ font-family:var(--f-mono); font-size:16px; font-weight:400; font-variant-numeric:tabular-nums; }
 .slider input[type=range]{
-  -webkit-appearance:none; appearance:none; width:100%; height:24px; background:transparent; cursor:pointer; margin:0;
+  -webkit-appearance:none; appearance:none; width:100%; height:44px; background:transparent;
+  cursor:pointer; margin:0; touch-action:pan-y;
 }
 .slider input[type=range]::-webkit-slider-runnable-track{ height:2px; background:var(--hair-firm); }
 .slider input[type=range]::-moz-range-track{ height:2px; background:var(--hair-firm); }
 .slider input[type=range]::-webkit-slider-thumb{
-  -webkit-appearance:none; width:16px; height:16px; border-radius:50%; background:var(--teal);
-  border:none; margin-top:-7px; cursor:grab;
+  -webkit-appearance:none; width:26px; height:26px; border-radius:50%; background:var(--teal);
+  border:3px solid var(--paper-2); margin-top:-12px; cursor:grab;
 }
 .slider input[type=range]::-moz-range-thumb{
-  width:16px; height:16px; border-radius:50%; background:var(--teal); border:none; cursor:grab;
+  width:26px; height:26px; border-radius:50%; background:var(--teal); border:3px solid var(--paper-2); cursor:grab;
 }
 .slider__scale{ display:flex; justify-content:space-between; font-family:var(--f-mono); font-size:9.5px; letter-spacing:.06em; color:var(--ink-soft); text-transform:uppercase; margin-top:4px; }
 
@@ -755,7 +767,7 @@ table.data tbody tr:hover{ background:rgba(242,234,218,.05); }
 .pill{
   cursor:pointer; background:transparent; border:1px solid var(--hair-firm); border-radius:2px; color:var(--ink-soft);
   font-family:var(--f-body); font-size:14px; font-weight:400; letter-spacing:-.005em;
-  padding:0 14px; min-height:40px; display:inline-flex; align-items:center;
+  padding:0 14px; min-height:44px; display:inline-flex; align-items:center;
   transition:background var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
 }
 .pill:hover{ color:var(--teal); border-color:var(--teal); }
@@ -2201,9 +2213,13 @@ function renderLibrary(){
 var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* IntersectionObserver is unreliable in the embedded preview — poll instead. */
+var revealDone = false;
 function revealPass(){
+  if(revealDone) return;
   var vh = window.innerHeight || document.documentElement.clientHeight || 800;
-  $$(".rv:not(.in), .gap:not(.in)").forEach(function(el){
+  var left = $$(".rv:not(.in), .gap:not(.in)");
+  if(!left.length){ revealDone = true; return; }
+  left.forEach(function(el){
     var r = el.getBoundingClientRect();
     if(r.top < vh * 0.92 && r.bottom > 0) el.classList.add("in");
   });
@@ -2271,18 +2287,27 @@ function boot(){
     });
   });
 
-  var secs = ["problem","story","hcei","dashboard","fixes","sites","tech","founder"];
-  function spy(){
-    var best = null, mid = window.innerHeight * 0.35;
-    secs.forEach(function(id){
+  var secs  = ["problem","story","hcei","dashboard","fixes","sites","tech","founder"];
+  var links = $$("#navLinks a");
+  var marks = [], current = null;
+  function measure(){
+    marks = secs.map(function(id){
       var el = document.getElementById(id);
-      if(!el) return;
-      var r = el.getBoundingClientRect();
-      if(r.top <= mid && r.bottom > mid) best = id;
-    });
-    $$("#navLinks a").forEach(function(a){
-      var on = best && a.getAttribute("href") === "#" + best;
-      if(on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+      return el ? { id:id, top:el.getBoundingClientRect().top + window.pageYOffset,
+                    bottom:el.getBoundingClientRect().bottom + window.pageYOffset } : null;
+    }).filter(Boolean);
+  }
+  function spy(){
+    /* read cached offsets instead of measuring the DOM every frame */
+    var y = window.pageYOffset + window.innerHeight * 0.35, best = null;
+    for(var i = 0; i < marks.length; i++){
+      if(y >= marks[i].top && y < marks[i].bottom){ best = marks[i].id; break; }
+    }
+    if(best === current) return;
+    current = best;
+    links.forEach(function(a){
+      if(best && a.getAttribute("href") === "#" + best) a.setAttribute("aria-current", "true");
+      else a.removeAttribute("aria-current");
     });
   }
 
@@ -2296,6 +2321,7 @@ function boot(){
   $("#heroHceiState").style.color = SIG_L[ws.k];
   countTo($("#heroHcei"), wv, 1200);
 
+  measure();
   var queued = false;
   var tick = function(){
     if(queued) return;
@@ -2303,7 +2329,9 @@ function boot(){
     requestAnimationFrame(function(){ queued = false; revealPass(); spy(); });
   };
   window.addEventListener("scroll", tick, { passive:true });
-  window.addEventListener("resize", tick, { passive:true });
+  window.addEventListener("resize", function(){ measure(); tick(); }, { passive:true });
+  /* re-measure once images have settled, so the offsets are not stale */
+  window.addEventListener("load", measure);
   tick();
   /* safety net: the preview throttles scroll/rAF, so sweep for a few seconds */
   var n = 0, sweep = setInterval(function(){
