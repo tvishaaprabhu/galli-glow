@@ -3,7 +3,7 @@
 Measuring indoor air quality in Mumbai's underserved classrooms, and handing the children
 the tools to change it.
 
-**Tvishaa Prabhu** · Grade 11, IB Diploma Programme, Dhirubhai Ambani International School, Mumbai
+**Tvishaa Prabhu** · Grade 12, IB Diploma Programme, Dhirubhai Ambani International School, Mumbai
 [galliglow.com](https://www.galliglow.com) · tvishaaprabhu@gmail.com
 
 🔗 **[tvishaaprabhu.github.io/galli-glow](https://tvishaaprabhu.github.io/galli-glow/)**
@@ -26,7 +26,7 @@ generated for schools carrying no instruments at all.
 
 *Machine Learning Prediction of Classroom Air Quality in Underserved Schools: A
 Satellite-Informed Framework and Healthy Classroom Environmental Index (HCEI) in Mumbai,
-India.* Tvishaa Prabhu. Submitted to IJSDR.
+India.* Tvishaa Prabhu. Published in [IJSDR](https://ijsdr.org/viewpaperforall.php?paper=IJSDR2610077).
 
 ## The site
 
